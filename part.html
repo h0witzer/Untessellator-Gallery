@@ -34,6 +34,10 @@
       <canvas id="view" aria-label="3D view of the exported STEP, faces colored by surface type"></canvas>
       <div class="status" id="status">Loading…</div>
       <div class="tools">
+        <span class="which" id="which" hidden>
+          <button data-view="original" aria-pressed="true">Original</button>
+          <button data-view="ours" id="show-ours" aria-pressed="false">Untessellator</button>
+        </span>
         <button id="fit">Fit</button>
         <button id="edges" aria-pressed="true">Edges</button>
         <button id="mesh" aria-pressed="false">Input triangles</button>

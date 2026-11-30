@@ -59,9 +59,14 @@
       </details>
     </section>
 
+    <section class="corpus" id="corpus" hidden></section>
+
     <div class="tabs" role="tablist" aria-label="Collections">
       <button class="tab" role="tab" id="tab-oneshot" data-corpus="oneshot" aria-selected="true">
         One-shot<span class="count" data-count="oneshot"></span><small>Auto-paint, no hands</small>
+      </button>
+      <button class="tab" role="tab" id="tab-missed" data-corpus="missed" aria-selected="false">
+        Not matched yet<span class="count" data-count="missed"></span><small>The one-shot misses, to paint or fix</small>
       </button>
       <button class="tab" role="tab" id="tab-painted" data-corpus="painted" aria-selected="false">
         Painted by hand<span class="count" data-count="painted"></span><small>Auto-paint, then fixed in Untessellator</small>
@@ -79,6 +84,7 @@
         </select>
       </label>
       <div class="filters" id="filters" aria-label="Show parts with these surface types"></div>
+      <div class="filters" id="reasons" aria-label="Show parts that missed for this reason" hidden></div>
     </div>
     <div class="grid" id="grid" role="tabpanel"></div>
 

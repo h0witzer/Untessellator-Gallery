@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25",
+ "generated": "2026-11-30",
  "engine": "9feb8f41f9d19da34164ce8240b86aa2a7fadc57",
  "criteria": {
   "tol_mm": 0.001
@@ -30,9 +30,6051 @@
     "a face is more than the tolerance off": 4,
     "not the same solids": 1
    }
+  },
+  "missed": {
+   "parts": 128,
+   "painted": 9
   }
  },
  "parts": [
+  {
+   "id": "00008046_007",
+   "corpus": "missed",
+   "title": "ABC 00008046 \u00b7 part 7",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 57004,
+   "faces": 1624,
+   "types": {
+    "plane": 1624
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 153,
+   "ours_types": {
+    "cone": 2,
+    "cylinder": 11,
+    "plane": 136,
+    "revolution": 1,
+    "sphere": 3
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -1488,
+    "cylinder": 11,
+    "cone": 2,
+    "sphere": 3,
+    "revolution": 1
+   },
+   "types_off": 1505,
+   "groups": 151,
+   "group_types": {
+    "plane": 136,
+    "cone": 2,
+    "cylinder": 12,
+    "torus": 1
+   },
+   "ours_view": true,
+   "diag_mm": 150.38338468446284,
+   "tier": "analytic",
+   "paint_secs": 53,
+   "knit_secs": 44.6,
+   "repaired": true,
+   "zip_bytes": 656648,
+   "stl_bytes": 2850284
+  },
+  {
+   "id": "00003357_004",
+   "corpus": "missed",
+   "title": "ABC 00003357 \u00b7 part 4",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 53258,
+   "faces": 682,
+   "types": {
+    "cone": 98,
+    "cylinder": 76,
+    "plane": 508
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 682,
+   "ours_types": {
+    "cone": 56,
+    "cylinder": 100,
+    "plane": 508,
+    "torus": 18
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": 24,
+    "cone": -42,
+    "torus": 18
+   },
+   "types_off": 84,
+   "groups": 682,
+   "group_types": {
+    "cylinder": 100,
+    "plane": 508,
+    "cone": 56,
+    "torus": 18
+   },
+   "ours_view": true,
+   "diag_mm": 69.93395562919352,
+   "tier": "analytic",
+   "paint_secs": 144.2,
+   "knit_secs": 20.6,
+   "painted": "p-00003357_004",
+   "zip_bytes": 1749627,
+   "stl_bytes": 2662984
+  },
+  {
+   "id": "00008883_000",
+   "corpus": "missed",
+   "title": "ABC 00008883 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 49306,
+   "faces": 562,
+   "types": {
+    "bspline": 46,
+    "cylinder": 4,
+    "plane": 512
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 826,
+   "ours_types": {
+    "bspline": 2,
+    "cone": 3,
+    "cylinder": 24,
+    "plane": 783,
+    "sphere": 1,
+    "torus": 13
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 271,
+    "cylinder": 20,
+    "cone": 3,
+    "sphere": 1,
+    "torus": 13,
+    "bspline": -44
+   },
+   "types_off": 352,
+   "groups": 577,
+   "group_types": {
+    "plane": 519,
+    "cylinder": 26,
+    "torus": 23,
+    "none": 3,
+    "cone": 9
+   },
+   "ours_view": true,
+   "diag_mm": 89.10917226125507,
+   "tier": "hybrid",
+   "paint_secs": 68.1,
+   "knit_secs": 84.8,
+   "repaired": true,
+   "zip_bytes": 990107,
+   "stl_bytes": 2465384
+  },
+  {
+   "id": "00008829_000",
+   "corpus": "missed",
+   "title": "ABC 00008829 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 32528,
+   "faces": 484,
+   "types": {
+    "bspline": 120,
+    "cylinder": 2,
+    "plane": 362
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 430,
+   "ours_types": {
+    "cone": 24,
+    "cylinder": 2,
+    "plane": 362,
+    "revolution": 22,
+    "sphere": 20
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    2,
+    2
+   ],
+   "type_diff": {
+    "cone": 24,
+    "sphere": 20,
+    "bspline": -120,
+    "revolution": 22
+   },
+   "types_off": 186,
+   "groups": 430,
+   "group_types": {
+    "plane": 362,
+    "cylinder": 2,
+    "sphere": 20,
+    "cone": 24,
+    "torus": 22
+   },
+   "ours_view": true,
+   "diag_mm": 89.67759442192379,
+   "tier": "analytic",
+   "paint_secs": 43.5,
+   "knit_secs": 41.8,
+   "repaired": true,
+   "zip_bytes": 1335598,
+   "stl_bytes": 1626484
+  },
+  {
+   "id": "00004314_026",
+   "corpus": "missed",
+   "title": "ABC 00004314 \u00b7 part 26",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 48714,
+   "faces": 276,
+   "types": {
+    "cylinder": 54,
+    "plane": 222
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 1 valid closed solid; face types differ",
+   "ours_faces": 48711,
+   "ours_types": {
+    "plane": 48711
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    0
+   ],
+   "type_diff": {
+    "plane": 48489,
+    "cylinder": -54
+   },
+   "types_off": 48543,
+   "groups": 658,
+   "group_types": {
+    "cylinder": 168,
+    "plane": 415,
+    "none": 315,
+    "cone": 6,
+    "torus": 81
+   },
+   "ours_view": false,
+   "diag_mm": 140.4084546956669,
+   "tier": "none",
+   "paint_secs": 61.5,
+   "knit_secs": 40.1,
+   "repaired": true,
+   "zip_bytes": 102171,
+   "stl_bytes": 2435784
+  },
+  {
+   "id": "00008178_017",
+   "corpus": "missed",
+   "title": "ABC 00008178 \u00b7 part 17",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 37720,
+   "faces": 225,
+   "types": {
+    "cone": 4,
+    "cylinder": 74,
+    "plane": 147
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 225,
+   "ours_types": {
+    "cone": 40,
+    "cylinder": 2,
+    "plane": 183
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 36,
+    "cylinder": -72,
+    "cone": 36
+   },
+   "types_off": 144,
+   "groups": 225,
+   "group_types": {
+    "cylinder": 2,
+    "plane": 183,
+    "cone": 40
+   },
+   "ours_view": true,
+   "diag_mm": 87.7252408476072,
+   "tier": "analytic",
+   "paint_secs": 64.3,
+   "knit_secs": 3.9,
+   "painted": "p-00008178_017",
+   "zip_bytes": 340549,
+   "stl_bytes": 1886084
+  },
+  {
+   "id": "00006734_000",
+   "corpus": "missed",
+   "title": "ABC 00006734 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 21438,
+   "faces": 211,
+   "types": {
+    "cylinder": 8,
+    "plane": 203
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 209,
+   "ours_types": {
+    "cone": 2,
+    "cylinder": 8,
+    "plane": 199
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -4,
+    "cone": 2
+   },
+   "types_off": 6,
+   "groups": 211,
+   "group_types": {
+    "plane": 201,
+    "cone": 2,
+    "cylinder": 8
+   },
+   "ours_view": true,
+   "diag_mm": 95.46203462109952,
+   "tier": "analytic",
+   "paint_secs": 27.6,
+   "knit_secs": 2.9,
+   "zip_bytes": 253128,
+   "stl_bytes": 1071984
+  },
+  {
+   "id": "00001555_001",
+   "corpus": "missed",
+   "title": "ABC 00001555 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 41582,
+   "faces": 197,
+   "types": {
+    "cone": 3,
+    "cylinder": 65,
+    "extrusion": 1,
+    "plane": 128
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 216,
+   "ours_types": {
+    "cone": 18,
+    "cylinder": 36,
+    "plane": 162
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 34,
+    "cylinder": -29,
+    "cone": 15,
+    "extrusion": -1
+   },
+   "types_off": 79,
+   "groups": 217,
+   "group_types": {
+    "cylinder": 36,
+    "plane": 163,
+    "cone": 18
+   },
+   "ours_view": true,
+   "diag_mm": 121.81128508317946,
+   "tier": "analytic",
+   "paint_secs": 32.4,
+   "knit_secs": 5,
+   "zip_bytes": 430350,
+   "stl_bytes": 2079184
+  },
+  {
+   "id": "00003840_000",
+   "corpus": "missed",
+   "title": "ABC 00003840 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 8472,
+   "faces": 175,
+   "types": {
+    "cone": 6,
+    "cylinder": 19,
+    "plane": 150
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 3215,
+   "ours_types": {
+    "plane": 3215
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    4,
+    4
+   ],
+   "type_diff": {
+    "plane": 3065,
+    "cylinder": -19,
+    "cone": -6
+   },
+   "types_off": 3090,
+   "groups": 254,
+   "group_types": {
+    "plane": 218,
+    "cylinder": 12,
+    "torus": 13,
+    "none": 3,
+    "cone": 13
+   },
+   "ours_view": false,
+   "diag_mm": 407.3784483717321,
+   "tier": "planar",
+   "paint_secs": 12.9,
+   "knit_secs": 52.3,
+   "repaired": true,
+   "zip_bytes": 54878,
+   "stl_bytes": 423684
+  },
+  {
+   "id": "00005406_001",
+   "corpus": "missed",
+   "title": "ABC 00005406 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 23798,
+   "faces": 166,
+   "types": {
+    "cylinder": 94,
+    "plane": 60,
+    "torus": 12
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 382,
+   "ours_types": {
+    "cone": 15,
+    "cylinder": 86,
+    "plane": 269,
+    "revolution": 6,
+    "torus": 6
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    2,
+    2
+   ],
+   "type_diff": {
+    "plane": 209,
+    "cylinder": -8,
+    "cone": 15,
+    "torus": -6,
+    "revolution": 6
+   },
+   "types_off": 244,
+   "groups": 183,
+   "group_types": {
+    "cylinder": 89,
+    "plane": 67,
+    "torus": 15,
+    "cone": 17
+   },
+   "ours_view": true,
+   "diag_mm": 122.67935544217414,
+   "tier": "hybrid",
+   "paint_secs": 30.5,
+   "knit_secs": 61.4,
+   "repaired": true,
+   "zip_bytes": 831981,
+   "stl_bytes": 1189984
+  },
+  {
+   "id": "00003395_000",
+   "corpus": "missed",
+   "title": "ABC 00003395 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 43450,
+   "faces": 162,
+   "types": {
+    "cylinder": 20,
+    "plane": 138,
+    "torus": 4
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 162,
+   "ours_types": {
+    "cone": 2,
+    "cylinder": 12,
+    "plane": 142,
+    "torus": 6
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 4,
+    "cylinder": -8,
+    "cone": 2,
+    "torus": 2
+   },
+   "types_off": 16,
+   "groups": 166,
+   "group_types": {
+    "plane": 144,
+    "cylinder": 14,
+    "torus": 4,
+    "cone": 4,
+    "none": 2
+   },
+   "ours_view": true,
+   "diag_mm": 56.434864618709426,
+   "tier": "analytic",
+   "paint_secs": 20.8,
+   "knit_secs": 16.2,
+   "repaired": true,
+   "zip_bytes": 257356,
+   "stl_bytes": 2172584
+  },
+  {
+   "id": "00001036_001",
+   "corpus": "missed",
+   "title": "ABC 00001036 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 11696,
+   "faces": 150,
+   "types": {
+    "bspline": 8,
+    "cylinder": 72,
+    "plane": 38,
+    "torus": 32
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 11696,
+   "ours_types": {
+    "plane": 11696
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 11658,
+    "cylinder": -72,
+    "torus": -32,
+    "bspline": -8
+   },
+   "types_off": 11770,
+   "groups": 356,
+   "group_types": {
+    "cylinder": 23,
+    "torus": 64,
+    "cone": 87,
+    "plane": 179,
+    "sphere": 3
+   },
+   "ours_view": false,
+   "diag_mm": 184.17344395711024,
+   "tier": "faceted",
+   "paint_secs": 31.2,
+   "knit_secs": 124.7,
+   "repaired": true,
+   "zip_bytes": 118748,
+   "stl_bytes": 584884
+  },
+  {
+   "id": "00005260_009",
+   "corpus": "missed",
+   "title": "ABC 00005260 \u00b7 part 9",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 36956,
+   "faces": 146,
+   "types": {
+    "cone": 20,
+    "cylinder": 36,
+    "plane": 86,
+    "sphere": 4
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 2236,
+   "ours_types": {
+    "bspline": 8,
+    "cone": 11,
+    "cylinder": 33,
+    "plane": 2183,
+    "sphere": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 2097,
+    "cylinder": -3,
+    "cone": -9,
+    "sphere": -3,
+    "bspline": 8
+   },
+   "types_off": 2120,
+   "groups": 141,
+   "group_types": {
+    "cylinder": 37,
+    "plane": 83,
+    "cone": 17,
+    "sphere": 3,
+    "torus": 1
+   },
+   "ours_view": false,
+   "diag_mm": 118.96322992168633,
+   "tier": "hybrid",
+   "paint_secs": 60.8,
+   "knit_secs": 42,
+   "repaired": true,
+   "zip_bytes": 44832,
+   "stl_bytes": 1847884
+  },
+  {
+   "id": "00006724_000",
+   "corpus": "missed",
+   "title": "ABC 00006724 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 55440,
+   "faces": 142,
+   "types": {
+    "cylinder": 64,
+    "plane": 78
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 1629,
+   "ours_types": {
+    "bspline": 5,
+    "cone": 8,
+    "cylinder": 21,
+    "plane": 1594,
+    "sphere": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 1516,
+    "cylinder": -43,
+    "cone": 8,
+    "sphere": 1,
+    "bspline": 5
+   },
+   "types_off": 1573,
+   "groups": 282,
+   "group_types": {
+    "plane": 244,
+    "cylinder": 24,
+    "cone": 10,
+    "none": 14,
+    "torus": 5
+   },
+   "ours_view": false,
+   "diag_mm": 468.47522785089404,
+   "tier": "hybrid",
+   "paint_secs": 50.5,
+   "knit_secs": 56.6,
+   "repaired": true,
+   "zip_bytes": 44163,
+   "stl_bytes": 2772084
+  },
+  {
+   "id": "00008690_011",
+   "corpus": "missed",
+   "title": "ABC 00008690 \u00b7 part 11",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 32426,
+   "faces": 141,
+   "types": {
+    "cylinder": 131,
+    "plane": 10
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 151,
+   "ours_types": {
+    "cylinder": 135,
+    "plane": 16
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 6,
+    "cylinder": 4
+   },
+   "types_off": 10,
+   "groups": 151,
+   "group_types": {
+    "cylinder": 135,
+    "plane": 16
+   },
+   "ours_view": true,
+   "diag_mm": 166.27687779604233,
+   "tier": "analytic",
+   "paint_secs": 17.1,
+   "knit_secs": 7.6,
+   "zip_bytes": 220449,
+   "stl_bytes": 1621384
+  },
+  {
+   "id": "00002311_011",
+   "corpus": "missed",
+   "title": "ABC 00002311 \u00b7 part 11",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 9672,
+   "faces": 133,
+   "types": {
+    "cylinder": 46,
+    "plane": 87
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 339,
+   "ours_types": {
+    "cylinder": 22,
+    "plane": 317
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 230,
+    "cylinder": -24
+   },
+   "types_off": 254,
+   "groups": 339,
+   "group_types": {
+    "plane": 317,
+    "cylinder": 22
+   },
+   "ours_view": true,
+   "diag_mm": 1960.0823347449275,
+   "tier": "analytic",
+   "paint_secs": 12,
+   "knit_secs": 5.3,
+   "zip_bytes": 298106,
+   "stl_bytes": 483684
+  },
+  {
+   "id": "00002313_013",
+   "corpus": "missed",
+   "title": "ABC 00002313 \u00b7 part 13",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 16416,
+   "faces": 128,
+   "types": {
+    "cylinder": 70,
+    "plane": 58
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 684,
+   "ours_types": {
+    "cylinder": 4,
+    "plane": 680
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 622,
+    "cylinder": -66
+   },
+   "types_off": 688,
+   "groups": 684,
+   "group_types": {
+    "plane": 680,
+    "cylinder": 4
+   },
+   "ours_view": false,
+   "diag_mm": 2001.6295863212065,
+   "tier": "analytic",
+   "paint_secs": 8.7,
+   "knit_secs": 7.1,
+   "zip_bytes": 43508,
+   "stl_bytes": 820884
+  },
+  {
+   "id": "00005828_013",
+   "corpus": "missed",
+   "title": "ABC 00005828 \u00b7 part 13",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 35060,
+   "faces": 116,
+   "types": {
+    "cylinder": 57,
+    "plane": 59
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 177,
+   "ours_types": {
+    "bspline": 2,
+    "cone": 8,
+    "cylinder": 64,
+    "plane": 102,
+    "sphere": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 43,
+    "cylinder": 7,
+    "cone": 8,
+    "sphere": 1,
+    "bspline": 2
+   },
+   "types_off": 61,
+   "groups": 179,
+   "group_types": {
+    "plane": 112,
+    "cylinder": 65,
+    "cone": 8,
+    "none": 18,
+    "torus": 1
+   },
+   "ours_view": true,
+   "diag_mm": 277.77977191399,
+   "tier": "analytic",
+   "paint_secs": 22.5,
+   "knit_secs": 33.9,
+   "repaired": true,
+   "zip_bytes": 307533,
+   "stl_bytes": 1753084
+  },
+  {
+   "id": "00003043_030",
+   "corpus": "missed",
+   "title": "ABC 00003043 \u00b7 part 30",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 46860,
+   "faces": 115,
+   "types": {
+    "cylinder": 61,
+    "plane": 54
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 202,
+   "ours_types": {
+    "cone": 7,
+    "cylinder": 43,
+    "plane": 148,
+    "torus": 4
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 94,
+    "cylinder": -18,
+    "cone": 7,
+    "torus": 4
+   },
+   "types_off": 123,
+   "groups": 202,
+   "group_types": {
+    "plane": 156,
+    "cylinder": 40,
+    "none": 1,
+    "torus": 5,
+    "cone": 8
+   },
+   "ours_view": true,
+   "diag_mm": 234.86425174045544,
+   "tier": "analytic",
+   "paint_secs": 51.2,
+   "knit_secs": 136.8,
+   "repaired": true,
+   "zip_bytes": 498943,
+   "stl_bytes": 2343084
+  },
+  {
+   "id": "00005134_007",
+   "corpus": "missed",
+   "title": "ABC 00005134 \u00b7 part 7",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 31210,
+   "faces": 105,
+   "types": {
+    "cylinder": 39,
+    "plane": 58,
+    "torus": 8
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 122,
+   "ours_types": {
+    "cone": 5,
+    "cylinder": 39,
+    "plane": 64,
+    "revolution": 5,
+    "torus": 9
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 6,
+    "cone": 5,
+    "torus": 1,
+    "revolution": 5
+   },
+   "types_off": 17,
+   "groups": 122,
+   "group_types": {
+    "cylinder": 39,
+    "plane": 64,
+    "cone": 5,
+    "torus": 14
+   },
+   "ours_view": true,
+   "diag_mm": 190.25981511163494,
+   "tier": "analytic",
+   "paint_secs": 19.9,
+   "knit_secs": 12.5,
+   "zip_bytes": 286985,
+   "stl_bytes": 1560584
+  },
+  {
+   "id": "00007005_007",
+   "corpus": "missed",
+   "title": "ABC 00007005 \u00b7 part 7",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 27304,
+   "faces": 103,
+   "types": {
+    "cone": 2,
+    "cylinder": 30,
+    "plane": 71
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 113,
+   "ours_types": {
+    "cone": 6,
+    "cylinder": 30,
+    "plane": 76,
+    "torus": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 5,
+    "cone": 4,
+    "torus": 1
+   },
+   "types_off": 10,
+   "groups": 116,
+   "group_types": {
+    "cylinder": 31,
+    "cone": 9,
+    "plane": 76,
+    "torus": 2,
+    "none": 2
+   },
+   "ours_view": true,
+   "diag_mm": 150.05665626690072,
+   "tier": "analytic",
+   "paint_secs": 21.2,
+   "knit_secs": 12.3,
+   "repaired": true,
+   "zip_bytes": 183344,
+   "stl_bytes": 1365284
+  },
+  {
+   "id": "00002312_012",
+   "corpus": "missed",
+   "title": "ABC 00002312 \u00b7 part 12",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 39756,
+   "faces": 100,
+   "types": {
+    "cone": 8,
+    "cylinder": 30,
+    "plane": 62
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 108,
+   "ours_types": {
+    "bspline": 1,
+    "cone": 12,
+    "cylinder": 26,
+    "plane": 67,
+    "sphere": 1,
+    "torus": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 5,
+    "cylinder": -4,
+    "cone": 4,
+    "sphere": 1,
+    "torus": 1,
+    "bspline": 1
+   },
+   "types_off": 16,
+   "groups": 109,
+   "group_types": {
+    "cylinder": 26,
+    "cone": 12,
+    "plane": 68,
+    "none": 1,
+    "torus": 1,
+    "sphere": 1
+   },
+   "ours_view": true,
+   "diag_mm": 107.91126013498314,
+   "tier": "analytic",
+   "paint_secs": 21.8,
+   "knit_secs": 9.2,
+   "zip_bytes": 223084,
+   "stl_bytes": 1987884
+  },
+  {
+   "id": "00001129_001",
+   "corpus": "missed",
+   "title": "ABC 00001129 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 27100,
+   "faces": 95,
+   "types": {
+    "cylinder": 42,
+    "plane": 46,
+    "torus": 7
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 104,
+   "ours_types": {
+    "cone": 1,
+    "cylinder": 47,
+    "plane": 48,
+    "torus": 8
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    5,
+    5
+   ],
+   "type_diff": {
+    "plane": 2,
+    "cylinder": 5,
+    "cone": 1,
+    "torus": 1
+   },
+   "types_off": 9,
+   "groups": 105,
+   "group_types": {
+    "cylinder": 47,
+    "torus": 8,
+    "plane": 49,
+    "cone": 1
+   },
+   "ours_view": true,
+   "diag_mm": 124.05836308725706,
+   "tier": "analytic",
+   "paint_secs": 33.7,
+   "knit_secs": 12.1,
+   "zip_bytes": 339364,
+   "stl_bytes": 1355084
+  },
+  {
+   "id": "00004135_005",
+   "corpus": "missed",
+   "title": "ABC 00004135 \u00b7 part 5",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 31050,
+   "faces": 90,
+   "types": {
+    "bspline": 10,
+    "plane": 80
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 112,
+   "ours_types": {
+    "cone": 2,
+    "cylinder": 10,
+    "plane": 96,
+    "revolution": 2,
+    "sphere": 2
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 16,
+    "cylinder": 10,
+    "cone": 2,
+    "sphere": 2,
+    "bspline": -10,
+    "revolution": 2
+   },
+   "types_off": 42,
+   "groups": 112,
+   "group_types": {
+    "sphere": 2,
+    "plane": 96,
+    "cylinder": 10,
+    "torus": 2,
+    "cone": 2
+   },
+   "ours_view": true,
+   "diag_mm": 239.57814707246712,
+   "tier": "analytic",
+   "paint_secs": 13.8,
+   "knit_secs": 5.8,
+   "zip_bytes": 159412,
+   "stl_bytes": 1552584
+  },
+  {
+   "id": "00000378_011",
+   "corpus": "missed",
+   "title": "ABC 00000378 \u00b7 part 11",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 33970,
+   "faces": 86,
+   "types": {
+    "cylinder": 43,
+    "plane": 43
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 86,
+   "ours_types": {
+    "cone": 40,
+    "cylinder": 3,
+    "plane": 43
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -40,
+    "cone": 40
+   },
+   "types_off": 80,
+   "groups": 86,
+   "group_types": {
+    "plane": 43,
+    "cylinder": 3,
+    "cone": 40
+   },
+   "ours_view": true,
+   "diag_mm": 54.25442408707331,
+   "tier": "analytic",
+   "paint_secs": 36.5,
+   "knit_secs": 2.5,
+   "painted": "p-00000378_011",
+   "zip_bytes": 206153,
+   "stl_bytes": 1698584
+  },
+  {
+   "id": "00008869_006",
+   "corpus": "missed",
+   "title": "ABC 00008869 \u00b7 part 6",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 13264,
+   "faces": 84,
+   "types": {
+    "cone": 21,
+    "cylinder": 14,
+    "plane": 49
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 84,
+   "ours_types": {
+    "cone": 13,
+    "cylinder": 14,
+    "plane": 49,
+    "sphere": 8
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cone": -8,
+    "sphere": 8
+   },
+   "types_off": 16,
+   "groups": 84,
+   "group_types": {
+    "plane": 49,
+    "sphere": 8,
+    "cylinder": 14,
+    "cone": 13
+   },
+   "ours_view": true,
+   "diag_mm": 134.87028912045682,
+   "tier": "analytic",
+   "paint_secs": 12,
+   "knit_secs": 1.4,
+   "zip_bytes": 118177,
+   "stl_bytes": 663284
+  },
+  {
+   "id": "00000199_002",
+   "corpus": "missed",
+   "title": "ABC 00000199 \u00b7 part 2",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 25218,
+   "faces": 82,
+   "types": {
+    "bspline": 67,
+    "cylinder": 9,
+    "plane": 6
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 162,
+   "ours_types": {
+    "bspline": 23,
+    "cone": 20,
+    "cylinder": 32,
+    "plane": 71,
+    "revolution": 13,
+    "torus": 3
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 65,
+    "cylinder": 23,
+    "cone": 20,
+    "torus": 3,
+    "bspline": -44,
+    "revolution": 13
+   },
+   "types_off": 168,
+   "groups": 110,
+   "group_types": {
+    "torus": 41,
+    "cone": 22,
+    "cylinder": 32,
+    "plane": 15
+   },
+   "ours_view": true,
+   "diag_mm": 41.80540830589252,
+   "tier": "hybrid",
+   "paint_secs": 25.1,
+   "knit_secs": 44.9,
+   "repaired": true,
+   "zip_bytes": 829587,
+   "stl_bytes": 1260984
+  },
+  {
+   "id": "00009079_017",
+   "corpus": "missed",
+   "title": "ABC 00009079 \u00b7 part 17",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 34796,
+   "faces": 82,
+   "types": {
+    "cylinder": 34,
+    "plane": 44,
+    "torus": 4
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 1 valid closed solid; face types differ",
+   "ours_faces": 119,
+   "ours_types": {
+    "cone": 12,
+    "cylinder": 40,
+    "plane": 67
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    2
+   ],
+   "type_diff": {
+    "plane": 23,
+    "cylinder": 6,
+    "cone": 12,
+    "torus": -4
+   },
+   "types_off": 45,
+   "groups": 118,
+   "group_types": {
+    "plane": 67,
+    "cylinder": 36,
+    "cone": 15,
+    "none": 2,
+    "torus": 4
+   },
+   "ours_view": true,
+   "diag_mm": 48.99183127512347,
+   "tier": "analytic",
+   "paint_secs": 17.1,
+   "knit_secs": 21.6,
+   "repaired": true,
+   "zip_bytes": 317531,
+   "stl_bytes": 1739884
+  },
+  {
+   "id": "00003456_007",
+   "corpus": "missed",
+   "title": "ABC 00003456 \u00b7 part 7",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 31864,
+   "faces": 78,
+   "types": {
+    "cylinder": 30,
+    "plane": 40,
+    "torus": 8
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 894,
+   "ours_types": {
+    "bspline": 20,
+    "cone": 6,
+    "cylinder": 17,
+    "plane": 846,
+    "torus": 5
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 806,
+    "cylinder": -13,
+    "cone": 6,
+    "torus": -3,
+    "bspline": 20
+   },
+   "types_off": 848,
+   "groups": 110,
+   "group_types": {
+    "torus": 17,
+    "cylinder": 20,
+    "plane": 61,
+    "cone": 10,
+    "sphere": 1,
+    "none": 1
+   },
+   "ours_view": false,
+   "diag_mm": 72.38666137521166,
+   "tier": "hybrid",
+   "paint_secs": 28.6,
+   "knit_secs": 57.2,
+   "repaired": true,
+   "zip_bytes": 26794,
+   "stl_bytes": 1593284
+  },
+  {
+   "id": "00006268_006",
+   "corpus": "missed",
+   "title": "ABC 00006268 \u00b7 part 6",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 31910,
+   "faces": 78,
+   "types": {
+    "cylinder": 30,
+    "plane": 40,
+    "torus": 8
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 99,
+   "ours_types": {
+    "bspline": 17,
+    "cone": 6,
+    "cylinder": 22,
+    "plane": 44,
+    "sphere": 1,
+    "torus": 9
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 4,
+    "cylinder": -8,
+    "cone": 6,
+    "sphere": 1,
+    "torus": 1,
+    "bspline": 17
+   },
+   "types_off": 37,
+   "groups": 95,
+   "group_types": {
+    "torus": 16,
+    "cylinder": 20,
+    "plane": 54,
+    "cone": 11,
+    "sphere": 1,
+    "none": 1
+   },
+   "ours_view": true,
+   "diag_mm": 72.38666137521166,
+   "tier": "analytic",
+   "paint_secs": 33.2,
+   "knit_secs": 68.8,
+   "repaired": true,
+   "zip_bytes": 309835,
+   "stl_bytes": 1595584
+  },
+  {
+   "id": "00009232_000",
+   "corpus": "missed",
+   "title": "ABC 00009232 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 30770,
+   "faces": 69,
+   "types": {
+    "cylinder": 16,
+    "plane": 53
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 721,
+   "ours_types": {
+    "bspline": 3,
+    "cylinder": 15,
+    "plane": 703
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 650,
+    "cylinder": -1,
+    "bspline": 3
+   },
+   "types_off": 654,
+   "groups": 73,
+   "group_types": {
+    "plane": 59,
+    "cylinder": 15,
+    "cone": 2
+   },
+   "ours_view": false,
+   "diag_mm": 119.25288286745948,
+   "tier": "hybrid",
+   "paint_secs": 31.6,
+   "knit_secs": 37.8,
+   "repaired": true,
+   "zip_bytes": 22885,
+   "stl_bytes": 1538584
+  },
+  {
+   "id": "00001745_008",
+   "corpus": "missed",
+   "title": "ABC 00001745 \u00b7 part 8",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 19692,
+   "faces": 68,
+   "types": {
+    "cylinder": 8,
+    "plane": 60
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 70,
+   "ours_types": {
+    "cylinder": 8,
+    "plane": 62
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    2,
+    2
+   ],
+   "type_diff": {
+    "plane": 2
+   },
+   "types_off": 2,
+   "groups": 66,
+   "group_types": {
+    "cylinder": 6,
+    "plane": 58,
+    "torus": 2
+   },
+   "ours_view": true,
+   "diag_mm": 70.54054894419868,
+   "tier": "analytic",
+   "paint_secs": 12,
+   "knit_secs": 6.8,
+   "repaired": true,
+   "zip_bytes": 113782,
+   "stl_bytes": 984684
+  },
+  {
+   "id": "00008346_005",
+   "corpus": "missed",
+   "title": "ABC 00008346 \u00b7 part 5",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 11606,
+   "faces": 68,
+   "types": {
+    "bspline": 32,
+    "cylinder": 4,
+    "plane": 32
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 1058,
+   "ours_types": {
+    "cone": 2,
+    "cylinder": 1,
+    "plane": 1052,
+    "sphere": 1,
+    "torus": 2
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 1020,
+    "cylinder": -3,
+    "cone": 2,
+    "sphere": 1,
+    "torus": 2,
+    "bspline": -32
+   },
+   "types_off": 1060,
+   "groups": 66,
+   "group_types": {
+    "cone": 5,
+    "plane": 52,
+    "cylinder": 4,
+    "torus": 3,
+    "sphere": 2
+   },
+   "ours_view": false,
+   "diag_mm": 496.0134472964338,
+   "tier": "hybrid",
+   "paint_secs": 16.3,
+   "knit_secs": 28.4,
+   "repaired": true,
+   "zip_bytes": 108698,
+   "stl_bytes": 580384
+  },
+  {
+   "id": "00009784_000",
+   "corpus": "missed",
+   "title": "ABC 00009784 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 40034,
+   "faces": 68,
+   "types": {
+    "cylinder": 34,
+    "plane": 31,
+    "torus": 3
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 74,
+   "ours_types": {
+    "cone": 3,
+    "cylinder": 37,
+    "plane": 29,
+    "torus": 5
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    2,
+    2
+   ],
+   "type_diff": {
+    "plane": -2,
+    "cylinder": 3,
+    "cone": 3,
+    "torus": 2
+   },
+   "types_off": 10,
+   "groups": 73,
+   "group_types": {
+    "torus": 5,
+    "cone": 6,
+    "cylinder": 35,
+    "plane": 31
+   },
+   "ours_view": true,
+   "diag_mm": 264.09269578576396,
+   "tier": "analytic",
+   "paint_secs": 42.8,
+   "knit_secs": 30.3,
+   "repaired": true,
+   "zip_bytes": 279347,
+   "stl_bytes": 2001784
+  },
+  {
+   "id": "00003189_003",
+   "corpus": "missed",
+   "title": "ABC 00003189 \u00b7 part 3",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 29300,
+   "faces": 67,
+   "types": {
+    "cylinder": 32,
+    "plane": 33,
+    "torus": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 69,
+   "ours_types": {
+    "cylinder": 32,
+    "plane": 33,
+    "sphere": 1,
+    "torus": 3
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    5,
+    5
+   ],
+   "type_diff": {
+    "sphere": 1,
+    "torus": 1
+   },
+   "types_off": 2,
+   "groups": 74,
+   "group_types": {
+    "plane": 35,
+    "cylinder": 34,
+    "torus": 4,
+    "none": 1,
+    "sphere": 1
+   },
+   "ours_view": true,
+   "diag_mm": 1190.073085716589,
+   "tier": "analytic",
+   "paint_secs": 12.7,
+   "knit_secs": 14.1,
+   "repaired": true,
+   "zip_bytes": 113809,
+   "stl_bytes": 1465084
+  },
+  {
+   "id": "00001127_000",
+   "corpus": "missed",
+   "title": "ABC 00001127 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 54168,
+   "faces": 66,
+   "types": {
+    "cylinder": 24,
+    "plane": 42
+   },
+   "reason": "a face is more than the tolerance off",
+   "detail": "a face is 0.699 mm off; volume differs by 0.0029",
+   "ours_faces": 66,
+   "ours_types": {
+    "cylinder": 24,
+    "plane": 42
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    2,
+    2
+   ],
+   "type_diff": {},
+   "types_off": 0,
+   "groups": 66,
+   "group_types": {
+    "plane": 42,
+    "cylinder": 24
+   },
+   "ours_view": true,
+   "max_dev_mm": 0.6991828632511139,
+   "diag_mm": 200.9878995173139,
+   "tier": "analytic",
+   "paint_secs": 33.4,
+   "knit_secs": 3.6,
+   "zip_bytes": 139405,
+   "stl_bytes": 2708484
+  },
+  {
+   "id": "00004411_009",
+   "corpus": "missed",
+   "title": "ABC 00004411 \u00b7 part 9",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 11136,
+   "faces": 66,
+   "types": {
+    "cylinder": 37,
+    "plane": 29
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 72,
+   "ours_types": {
+    "bspline": 3,
+    "cone": 1,
+    "cylinder": 30,
+    "plane": 28,
+    "revolution": 8,
+    "torus": 2
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -1,
+    "cylinder": -7,
+    "cone": 1,
+    "torus": 2,
+    "bspline": 3,
+    "revolution": 8
+   },
+   "types_off": 22,
+   "groups": 77,
+   "group_types": {
+    "torus": 6,
+    "cylinder": 39,
+    "plane": 28,
+    "none": 1,
+    "cone": 1
+   },
+   "ours_view": true,
+   "diag_mm": 215.35800581922362,
+   "tier": "analytic",
+   "paint_secs": 9.6,
+   "knit_secs": 3.6,
+   "zip_bytes": 526954,
+   "stl_bytes": 556884
+  },
+  {
+   "id": "00003299_002",
+   "corpus": "missed",
+   "title": "ABC 00003299 \u00b7 part 2",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 42368,
+   "faces": 63,
+   "types": {
+    "bspline": 4,
+    "cylinder": 17,
+    "plane": 42
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 65,
+   "ours_types": {
+    "cylinder": 16,
+    "plane": 42,
+    "torus": 7
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -1,
+    "torus": 7,
+    "bspline": -4
+   },
+   "types_off": 12,
+   "groups": 67,
+   "group_types": {
+    "cylinder": 18,
+    "plane": 42,
+    "sphere": 4,
+    "torus": 3,
+    "cone": 1
+   },
+   "ours_view": true,
+   "diag_mm": 53.42943536679947,
+   "tier": "analytic",
+   "paint_secs": 16.6,
+   "knit_secs": 16,
+   "repaired": true,
+   "zip_bytes": 209627,
+   "stl_bytes": 2118484
+  },
+  {
+   "id": "00003838_001",
+   "corpus": "missed",
+   "title": "ABC 00003838 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 57542,
+   "faces": 63,
+   "types": {
+    "cylinder": 24,
+    "plane": 31,
+    "torus": 8
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 290,
+   "ours_types": {
+    "cylinder": 24,
+    "plane": 261,
+    "sphere": 1,
+    "torus": 4
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 230,
+    "sphere": 1,
+    "torus": -4
+   },
+   "types_off": 235,
+   "groups": 65,
+   "group_types": {
+    "cylinder": 23,
+    "torus": 9,
+    "plane": 31,
+    "sphere": 2
+   },
+   "ours_view": false,
+   "diag_mm": 56.65928337322843,
+   "tier": "hybrid",
+   "paint_secs": 38.3,
+   "knit_secs": 26.7,
+   "repaired": true,
+   "zip_bytes": 20810,
+   "stl_bytes": 2877184
+  },
+  {
+   "id": "00000088_000",
+   "corpus": "missed",
+   "title": "ABC 00000088 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 32890,
+   "faces": 61,
+   "types": {
+    "cylinder": 25,
+    "plane": 32,
+    "torus": 4
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 1 valid closed solid; face types differ",
+   "ours_faces": 76,
+   "ours_types": {
+    "cylinder": 20,
+    "plane": 44,
+    "sphere": 5,
+    "torus": 7
+   },
+   "ours_valid": false,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 12,
+    "cylinder": -5,
+    "sphere": 5,
+    "torus": 3
+   },
+   "types_off": 25,
+   "groups": 72,
+   "group_types": {
+    "cylinder": 21,
+    "plane": 44,
+    "torus": 10,
+    "none": 4
+   },
+   "ours_view": true,
+   "diag_mm": 158.6473296582731,
+   "tier": "analytic",
+   "paint_secs": 13.1,
+   "knit_secs": 16.3,
+   "repaired": true,
+   "zip_bytes": 225307,
+   "stl_bytes": 1644584
+  },
+  {
+   "id": "00000181_011",
+   "corpus": "missed",
+   "title": "ABC 00000181 \u00b7 part 11",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 55942,
+   "faces": 60,
+   "types": {
+    "bspline": 30,
+    "plane": 30
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 56,
+   "ours_types": {
+    "cylinder": 26,
+    "plane": 30
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": 26,
+    "bspline": -30
+   },
+   "types_off": 56,
+   "groups": 56,
+   "group_types": {
+    "plane": 30,
+    "cylinder": 26
+   },
+   "ours_view": true,
+   "diag_mm": 41.02663271007384,
+   "tier": "analytic",
+   "paint_secs": 48.5,
+   "knit_secs": 3.2,
+   "zip_bytes": 160058,
+   "stl_bytes": 2797184
+  },
+  {
+   "id": "00002247_001",
+   "corpus": "missed",
+   "title": "ABC 00002247 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 51820,
+   "faces": 60,
+   "types": {
+    "bspline": 16,
+    "cylinder": 26,
+    "plane": 18
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 375,
+   "ours_types": {
+    "bspline": 1,
+    "cone": 5,
+    "cylinder": 15,
+    "plane": 344,
+    "revolution": 1,
+    "torus": 9
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 326,
+    "cylinder": -11,
+    "cone": 5,
+    "torus": 9,
+    "bspline": -15,
+    "revolution": 1
+   },
+   "types_off": 367,
+   "groups": 82,
+   "group_types": {
+    "cylinder": 16,
+    "torus": 23,
+    "sphere": 1,
+    "plane": 37,
+    "cone": 6
+   },
+   "ours_view": false,
+   "diag_mm": 2067.3419543147625,
+   "tier": "hybrid",
+   "paint_secs": 31.9,
+   "knit_secs": 51.4,
+   "repaired": true,
+   "zip_bytes": 105657,
+   "stl_bytes": 2591084
+  },
+  {
+   "id": "00007317_003",
+   "corpus": "missed",
+   "title": "ABC 00007317 \u00b7 part 3",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 24376,
+   "faces": 60,
+   "types": {
+    "cylinder": 2,
+    "plane": 58
+   },
+   "reason": "a face is more than the tolerance off",
+   "detail": "a face is 0.0038 mm off",
+   "ours_faces": 60,
+   "ours_types": {
+    "cylinder": 2,
+    "plane": 58
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {},
+   "types_off": 0,
+   "groups": 60,
+   "group_types": {
+    "plane": 58,
+    "cylinder": 2
+   },
+   "ours_view": true,
+   "max_dev_mm": 0.003800968390537718,
+   "diag_mm": 172.43289106881204,
+   "tier": "analytic",
+   "paint_secs": 9.9,
+   "knit_secs": 1.3,
+   "zip_bytes": 77774,
+   "stl_bytes": 1218884
+  },
+  {
+   "id": "00000620_006",
+   "corpus": "missed",
+   "title": "ABC 00000620 \u00b7 part 6",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 39884,
+   "faces": 58,
+   "types": {
+    "cylinder": 28,
+    "plane": 30
+   },
+   "reason": "no export",
+   "ours_view": false,
+   "diag_mm": 40.62019226936279,
+   "zip_bytes": 19591,
+   "stl_bytes": 1994284
+  },
+  {
+   "id": "00004691_005",
+   "corpus": "missed",
+   "title": "ABC 00004691 \u00b7 part 5",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 24498,
+   "faces": 56,
+   "types": {
+    "cylinder": 30,
+    "plane": 26
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 63,
+   "ours_types": {
+    "cylinder": 29,
+    "plane": 33,
+    "sphere": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 7,
+    "cylinder": -1,
+    "sphere": 1
+   },
+   "types_off": 9,
+   "groups": 63,
+   "group_types": {
+    "cylinder": 29,
+    "plane": 33,
+    "sphere": 1
+   },
+   "ours_view": true,
+   "diag_mm": 77.25606799727774,
+   "tier": "analytic",
+   "paint_secs": 9.6,
+   "knit_secs": 1.7,
+   "zip_bytes": 76802,
+   "stl_bytes": 1224984
+  },
+  {
+   "id": "00005493_012",
+   "corpus": "missed",
+   "title": "ABC 00005493 \u00b7 part 12",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 35320,
+   "faces": 55,
+   "types": {
+    "cylinder": 24,
+    "plane": 31
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 1 valid closed solid; face types differ",
+   "ours_faces": 35320,
+   "ours_types": {
+    "plane": 35320
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    0
+   ],
+   "type_diff": {
+    "plane": 35289,
+    "cylinder": -24
+   },
+   "types_off": 35313,
+   "groups": 55,
+   "group_types": {
+    "plane": 31,
+    "cylinder": 24
+   },
+   "ours_view": false,
+   "diag_mm": 150.7116454929744,
+   "tier": "none",
+   "paint_secs": 18.8,
+   "knit_secs": 18.5,
+   "repaired": true,
+   "zip_bytes": 19151,
+   "stl_bytes": 1766084
+  },
+  {
+   "id": "00006266_004",
+   "corpus": "missed",
+   "title": "ABC 00006266 \u00b7 part 4",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 46328,
+   "faces": 54,
+   "types": {
+    "cylinder": 23,
+    "plane": 29,
+    "torus": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 59,
+   "ours_types": {
+    "cone": 10,
+    "cylinder": 16,
+    "plane": 30,
+    "torus": 3
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 1,
+    "cylinder": -7,
+    "cone": 10,
+    "torus": 1
+   },
+   "types_off": 19,
+   "groups": 63,
+   "group_types": {
+    "plane": 30,
+    "cylinder": 17,
+    "torus": 8,
+    "cone": 9
+   },
+   "ours_view": true,
+   "diag_mm": 46.35730826094199,
+   "tier": "analytic",
+   "paint_secs": 28,
+   "knit_secs": 50.7,
+   "repaired": true,
+   "zip_bytes": 115611,
+   "stl_bytes": 2316484
+  },
+  {
+   "id": "00007917_001",
+   "corpus": "missed",
+   "title": "ABC 00007917 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 32286,
+   "faces": 53,
+   "types": {
+    "cylinder": 19,
+    "plane": 32,
+    "torus": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 50,
+   "ours_types": {
+    "cylinder": 21,
+    "plane": 26,
+    "torus": 3
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -6,
+    "cylinder": 2,
+    "torus": 1
+   },
+   "types_off": 9,
+   "groups": 50,
+   "group_types": {
+    "cylinder": 21,
+    "plane": 26,
+    "torus": 2,
+    "cone": 2
+   },
+   "ours_view": true,
+   "diag_mm": 92.38683786221482,
+   "tier": "analytic",
+   "paint_secs": 19.6,
+   "knit_secs": 43.1,
+   "repaired": true,
+   "zip_bytes": 239730,
+   "stl_bytes": 1614384
+  },
+  {
+   "id": "00003751_021",
+   "corpus": "missed",
+   "title": "ABC 00003751 \u00b7 part 21",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 44700,
+   "faces": 51,
+   "types": {
+    "bspline": 23,
+    "cone": 1,
+    "cylinder": 15,
+    "plane": 12
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 44700,
+   "ours_types": {
+    "plane": 44700
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 44688,
+    "cylinder": -15,
+    "cone": -1,
+    "bspline": -23
+   },
+   "types_off": 44727,
+   "groups": 77,
+   "group_types": {
+    "cylinder": 34,
+    "plane": 17,
+    "cone": 13,
+    "torus": 14,
+    "none": 1
+   },
+   "ours_view": false,
+   "diag_mm": 73.10792995170397,
+   "tier": "faceted",
+   "paint_secs": 53.2,
+   "knit_secs": 168.2,
+   "repaired": true,
+   "zip_bytes": 52318,
+   "stl_bytes": 2235084
+  },
+  {
+   "id": "00002498_000",
+   "corpus": "missed",
+   "title": "ABC 00002498 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 9604,
+   "faces": 50,
+   "types": {
+    "cylinder": 42,
+    "plane": 8
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 235,
+   "ours_types": {
+    "cone": 13,
+    "cylinder": 11,
+    "plane": 193,
+    "sphere": 1,
+    "torus": 17
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 185,
+    "cylinder": -31,
+    "cone": 13,
+    "sphere": 1,
+    "torus": 17
+   },
+   "types_off": 247,
+   "groups": 239,
+   "group_types": {
+    "plane": 197,
+    "cone": 13,
+    "torus": 17,
+    "cylinder": 11,
+    "sphere": 1
+   },
+   "ours_view": false,
+   "diag_mm": 517.1645219233797,
+   "tier": "analytic",
+   "paint_secs": 9.1,
+   "knit_secs": 25.6,
+   "zip_bytes": 16570,
+   "stl_bytes": 480284
+  },
+  {
+   "id": "00003012_000",
+   "corpus": "missed",
+   "title": "ABC 00003012 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 30182,
+   "faces": 48,
+   "types": {
+    "cylinder": 12,
+    "plane": 24,
+    "torus": 12
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 49,
+   "ours_types": {
+    "cone": 1,
+    "cylinder": 12,
+    "plane": 24,
+    "torus": 12
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cone": 1
+   },
+   "types_off": 1,
+   "groups": 49,
+   "group_types": {
+    "torus": 12,
+    "cylinder": 12,
+    "plane": 24,
+    "cone": 1
+   },
+   "ours_view": true,
+   "diag_mm": 108.18321881422511,
+   "tier": "analytic",
+   "paint_secs": 21.8,
+   "knit_secs": 248.9,
+   "zip_bytes": 90776,
+   "stl_bytes": 1509184
+  },
+  {
+   "id": "00003399_001",
+   "corpus": "missed",
+   "title": "ABC 00003399 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 30500,
+   "faces": 47,
+   "types": {
+    "cylinder": 12,
+    "plane": 28,
+    "torus": 7
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 132,
+   "ours_types": {
+    "cone": 4,
+    "cylinder": 15,
+    "plane": 110,
+    "sphere": 1,
+    "torus": 2
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 82,
+    "cylinder": 3,
+    "cone": 4,
+    "sphere": 1,
+    "torus": -5
+   },
+   "types_off": 95,
+   "groups": 52,
+   "group_types": {
+    "cone": 8,
+    "torus": 5,
+    "cylinder": 15,
+    "plane": 28
+   },
+   "ours_view": true,
+   "diag_mm": 148.8992951185468,
+   "tier": "hybrid",
+   "paint_secs": 10.3,
+   "knit_secs": 13,
+   "repaired": true,
+   "zip_bytes": 154588,
+   "stl_bytes": 1525084
+  },
+  {
+   "id": "00008313_000",
+   "corpus": "missed",
+   "title": "ABC 00008313 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 56218,
+   "faces": 45,
+   "types": {
+    "cylinder": 8,
+    "plane": 35,
+    "torus": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 43,
+   "ours_types": {
+    "cylinder": 8,
+    "plane": 33,
+    "torus": 2
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -2
+   },
+   "types_off": 2,
+   "groups": 43,
+   "group_types": {
+    "plane": 33,
+    "cylinder": 8,
+    "torus": 2
+   },
+   "ours_view": true,
+   "diag_mm": 51.60090713698256,
+   "tier": "analytic",
+   "paint_secs": 26.3,
+   "knit_secs": 8.2,
+   "zip_bytes": 159903,
+   "stl_bytes": 2810984
+  },
+  {
+   "id": "00008688_009",
+   "corpus": "missed",
+   "title": "ABC 00008688 \u00b7 part 9",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 53908,
+   "faces": 45,
+   "types": {
+    "cylinder": 35,
+    "plane": 10
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 47,
+   "ours_types": {
+    "cylinder": 33,
+    "plane": 14
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 4,
+    "cylinder": -2
+   },
+   "types_off": 6,
+   "groups": 47,
+   "group_types": {
+    "cylinder": 33,
+    "plane": 14
+   },
+   "ours_view": true,
+   "diag_mm": 55.425626188614245,
+   "tier": "analytic",
+   "paint_secs": 20.3,
+   "knit_secs": 3.3,
+   "painted": "p-00008688_009",
+   "zip_bytes": 64645,
+   "stl_bytes": 2695484
+  },
+  {
+   "id": "00003073_002",
+   "corpus": "missed",
+   "title": "ABC 00003073 \u00b7 part 2",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 17828,
+   "faces": 44,
+   "types": {
+    "cylinder": 20,
+    "plane": 24
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 41,
+   "ours_types": {
+    "bspline": 4,
+    "cylinder": 15,
+    "plane": 21,
+    "revolution": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -3,
+    "cylinder": -5,
+    "bspline": 4,
+    "revolution": 1
+   },
+   "types_off": 13,
+   "groups": 39,
+   "group_types": {
+    "none": 3,
+    "plane": 21,
+    "cylinder": 14,
+    "torus": 1
+   },
+   "ours_view": true,
+   "diag_mm": 293.2710225198869,
+   "tier": "analytic",
+   "paint_secs": 6.6,
+   "knit_secs": 1.7,
+   "zip_bytes": 86908,
+   "stl_bytes": 891484
+  },
+  {
+   "id": "00000034_014",
+   "corpus": "missed",
+   "title": "ABC 00000034 \u00b7 part 14",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 51382,
+   "faces": 42,
+   "types": {
+    "cone": 1,
+    "cylinder": 2,
+    "plane": 39
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 44,
+   "ours_types": {
+    "cone": 1,
+    "cylinder": 2,
+    "plane": 40,
+    "torus": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    3,
+    3
+   ],
+   "type_diff": {
+    "plane": 1,
+    "torus": 1
+   },
+   "types_off": 2,
+   "groups": 56,
+   "group_types": {
+    "plane": 52,
+    "cylinder": 2,
+    "cone": 1,
+    "torus": 1
+   },
+   "ours_view": true,
+   "diag_mm": 1082.2783051830734,
+   "tier": "analytic",
+   "paint_secs": 12.5,
+   "knit_secs": 5.2,
+   "zip_bytes": 61408,
+   "stl_bytes": 2569184
+  },
+  {
+   "id": "00007170_010",
+   "corpus": "missed",
+   "title": "ABC 00007170 \u00b7 part 10",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 43632,
+   "faces": 42,
+   "types": {
+    "cylinder": 33,
+    "plane": 9
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 1338,
+   "ours_types": {
+    "bspline": 4,
+    "cylinder": 26,
+    "plane": 1306,
+    "torus": 2
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    2,
+    2
+   ],
+   "type_diff": {
+    "plane": 1297,
+    "cylinder": -7,
+    "torus": 2,
+    "bspline": 4
+   },
+   "types_off": 1310,
+   "groups": 49,
+   "group_types": {
+    "plane": 14,
+    "cylinder": 31,
+    "cone": 1,
+    "torus": 2,
+    "none": 3
+   },
+   "ours_view": false,
+   "diag_mm": 45.130589958505475,
+   "tier": "hybrid",
+   "paint_secs": 37.6,
+   "knit_secs": 57,
+   "repaired": true,
+   "zip_bytes": 20576,
+   "stl_bytes": 2181684
+  },
+  {
+   "id": "00007162_002",
+   "corpus": "missed",
+   "title": "ABC 00007162 \u00b7 part 2",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 26662,
+   "faces": 41,
+   "types": {
+    "cylinder": 21,
+    "plane": 20
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 37,
+   "ours_types": {
+    "cylinder": 21,
+    "plane": 16
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -4
+   },
+   "types_off": 4,
+   "groups": 37,
+   "group_types": {
+    "plane": 16,
+    "cylinder": 21
+   },
+   "ours_view": true,
+   "diag_mm": 79.66858932674533,
+   "tier": "analytic",
+   "paint_secs": 12.5,
+   "knit_secs": 1.1,
+   "painted": "p-00007162_002",
+   "zip_bytes": 38596,
+   "stl_bytes": 1333184
+  },
+  {
+   "id": "00000270_015",
+   "corpus": "missed",
+   "title": "ABC 00000270 \u00b7 part 15",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 56906,
+   "faces": 40,
+   "types": {
+    "cone": 16,
+    "cylinder": 8,
+    "plane": 16
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 40,
+   "ours_types": {
+    "cone": 11,
+    "cylinder": 9,
+    "plane": 16,
+    "revolution": 4
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    2,
+    2
+   ],
+   "type_diff": {
+    "cylinder": 1,
+    "cone": -5,
+    "revolution": 4
+   },
+   "types_off": 10,
+   "groups": 40,
+   "group_types": {
+    "cylinder": 8,
+    "plane": 16,
+    "cone": 16
+   },
+   "ours_view": true,
+   "diag_mm": 35.61102945855596,
+   "tier": "analytic",
+   "paint_secs": 58.2,
+   "knit_secs": 15,
+   "repaired": true,
+   "zip_bytes": 104740,
+   "stl_bytes": 2845384
+  },
+  {
+   "id": "00002468_000",
+   "corpus": "missed",
+   "title": "ABC 00002468 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 40996,
+   "faces": 39,
+   "types": {
+    "cylinder": 13,
+    "plane": 26
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 27,
+   "ours_types": {
+    "cylinder": 14,
+    "plane": 13
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -13,
+    "cylinder": 1
+   },
+   "types_off": 14,
+   "groups": 27,
+   "group_types": {
+    "plane": 13,
+    "cylinder": 14
+   },
+   "ours_view": true,
+   "diag_mm": 45.793012877512226,
+   "tier": "analytic",
+   "paint_secs": 13.5,
+   "knit_secs": 1.5,
+   "zip_bytes": 49383,
+   "stl_bytes": 2049884
+  },
+  {
+   "id": "00000890_001",
+   "corpus": "missed",
+   "title": "ABC 00000890 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 8460,
+   "faces": 38,
+   "types": {
+    "cylinder": 26,
+    "plane": 12
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 38,
+   "ours_types": {
+    "cylinder": 22,
+    "plane": 12,
+    "revolution": 4
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -4,
+    "revolution": 4
+   },
+   "types_off": 8,
+   "groups": 38,
+   "group_types": {
+    "cylinder": 22,
+    "plane": 12,
+    "torus": 4
+   },
+   "ours_view": true,
+   "diag_mm": 133.96361474893106,
+   "tier": "analytic",
+   "paint_secs": 6.6,
+   "knit_secs": 1.1,
+   "zip_bytes": 81452,
+   "stl_bytes": 423084
+  },
+  {
+   "id": "00003994_029",
+   "corpus": "missed",
+   "title": "ABC 00003994 \u00b7 part 29",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 21318,
+   "faces": 38,
+   "types": {
+    "plane": 38
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 36,
+   "ours_types": {
+    "plane": 36
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    6,
+    6
+   ],
+   "type_diff": {
+    "plane": -2
+   },
+   "types_off": 2,
+   "groups": 36,
+   "group_types": {
+    "plane": 36
+   },
+   "ours_view": true,
+   "diag_mm": 2302.9424659109486,
+   "tier": "analytic",
+   "paint_secs": 6.8,
+   "knit_secs": 0.7,
+   "zip_bytes": 29802,
+   "stl_bytes": 1065984
+  },
+  {
+   "id": "00008274_000",
+   "corpus": "missed",
+   "title": "ABC 00008274 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 20126,
+   "faces": 37,
+   "types": {
+    "cylinder": 17,
+    "plane": 20
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 37,
+   "ours_types": {
+    "cylinder": 11,
+    "plane": 20,
+    "torus": 6
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -6,
+    "torus": 6
+   },
+   "types_off": 12,
+   "groups": 37,
+   "group_types": {
+    "plane": 20,
+    "cylinder": 11,
+    "torus": 6
+   },
+   "ours_view": true,
+   "diag_mm": 134.2076290467353,
+   "tier": "analytic",
+   "paint_secs": 8.9,
+   "knit_secs": 1.1,
+   "zip_bytes": 57046,
+   "stl_bytes": 1006384
+  },
+  {
+   "id": "00004300_012",
+   "corpus": "missed",
+   "title": "ABC 00004300 \u00b7 part 12",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 26406,
+   "faces": 36,
+   "types": {
+    "cylinder": 2,
+    "plane": 34
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 74,
+   "ours_types": {
+    "cylinder": 26,
+    "plane": 48
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 14,
+    "cylinder": 24
+   },
+   "types_off": 38,
+   "groups": 100,
+   "group_types": {
+    "plane": 48,
+    "cylinder": 52
+   },
+   "ours_view": true,
+   "diag_mm": 221.95126430282824,
+   "tier": "analytic",
+   "paint_secs": 28.9,
+   "knit_secs": 5,
+   "zip_bytes": 99911,
+   "stl_bytes": 1320384
+  },
+  {
+   "id": "00001002_004",
+   "corpus": "missed",
+   "title": "ABC 00001002 \u00b7 part 4",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 41428,
+   "faces": 34,
+   "types": {
+    "cylinder": 22,
+    "plane": 12
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 9190,
+   "ours_types": {
+    "bspline": 3,
+    "cone": 5,
+    "cylinder": 62,
+    "plane": 9109,
+    "torus": 11
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 9097,
+    "cylinder": 40,
+    "cone": 5,
+    "torus": 11,
+    "bspline": 3
+   },
+   "types_off": 9156,
+   "groups": 602,
+   "group_types": {
+    "cylinder": 117,
+    "plane": 436,
+    "cone": 10,
+    "torus": 25,
+    "none": 14
+   },
+   "ours_view": false,
+   "diag_mm": 270.30421777567597,
+   "tier": "hybrid",
+   "paint_secs": 35.9,
+   "knit_secs": 124.5,
+   "repaired": true,
+   "zip_bytes": 32774,
+   "stl_bytes": 2071484
+  },
+  {
+   "id": "00002146_016",
+   "corpus": "missed",
+   "title": "ABC 00002146 \u00b7 part 16",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 47256,
+   "faces": 34,
+   "types": {
+    "bspline": 6,
+    "cylinder": 2,
+    "plane": 26
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 6709,
+   "ours_types": {
+    "bspline": 31,
+    "cone": 1,
+    "cylinder": 9,
+    "plane": 6664,
+    "revolution": 1,
+    "torus": 3
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 6638,
+    "cylinder": 7,
+    "cone": 1,
+    "torus": 3,
+    "bspline": 25,
+    "revolution": 1
+   },
+   "types_off": 6675,
+   "groups": 110,
+   "group_types": {
+    "plane": 42,
+    "cone": 22,
+    "torus": 20,
+    "cylinder": 28
+   },
+   "ours_view": false,
+   "diag_mm": 83.31743925402182,
+   "tier": "hybrid",
+   "paint_secs": 119.5,
+   "knit_secs": 163,
+   "repaired": true,
+   "zip_bytes": 18762,
+   "stl_bytes": 2362884
+  },
+  {
+   "id": "00006774_036",
+   "corpus": "missed",
+   "title": "ABC 00006774 \u00b7 part 36",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 9602,
+   "faces": 34,
+   "types": {
+    "cylinder": 13,
+    "plane": 21
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 2268,
+   "ours_types": {
+    "plane": 2268
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    2,
+    2
+   ],
+   "type_diff": {
+    "plane": 2247,
+    "cylinder": -13
+   },
+   "types_off": 2260,
+   "groups": 75,
+   "group_types": {
+    "plane": 51,
+    "cylinder": 16,
+    "cone": 21,
+    "none": 6
+   },
+   "ours_view": false,
+   "diag_mm": 901.8835847229951,
+   "tier": "planar",
+   "paint_secs": 7.2,
+   "knit_secs": 30.4,
+   "repaired": true,
+   "zip_bytes": 11826,
+   "stl_bytes": 480184
+  },
+  {
+   "id": "00000424_002",
+   "corpus": "missed",
+   "title": "ABC 00000424 \u00b7 part 2",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 21466,
+   "faces": 32,
+   "types": {
+    "cylinder": 11,
+    "plane": 20,
+    "torus": 1
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 32,
+   "ours_types": {
+    "cone": 1,
+    "cylinder": 10,
+    "plane": 20,
+    "torus": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -1,
+    "cone": 1
+   },
+   "types_off": 2,
+   "groups": 32,
+   "group_types": {
+    "torus": 1,
+    "cone": 1,
+    "plane": 20,
+    "cylinder": 10
+   },
+   "ours_view": true,
+   "diag_mm": 133.83955259725332,
+   "tier": "analytic",
+   "paint_secs": 7.3,
+   "knit_secs": 1.2,
+   "painted": "p-00000424_002",
+   "zip_bytes": 59646,
+   "stl_bytes": 1073384
+  },
+  {
+   "id": "00004316_028",
+   "corpus": "missed",
+   "title": "ABC 00004316 \u00b7 part 28",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 45966,
+   "faces": 32,
+   "types": {
+    "bspline": 2,
+    "cylinder": 14,
+    "plane": 16
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 19468,
+   "ours_types": {
+    "bspline": 5,
+    "cone": 1,
+    "cylinder": 10,
+    "plane": 19452
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 19436,
+    "cylinder": -4,
+    "cone": 1,
+    "bspline": 3
+   },
+   "types_off": 19444,
+   "groups": 50,
+   "group_types": {
+    "plane": 28,
+    "cylinder": 19,
+    "torus": 10,
+    "cone": 3,
+    "none": 3
+   },
+   "ours_view": false,
+   "diag_mm": 291.2456011053214,
+   "tier": "hybrid",
+   "paint_secs": 42.5,
+   "knit_secs": 226.2,
+   "repaired": true,
+   "zip_bytes": 12379,
+   "stl_bytes": 2298384
+  },
+  {
+   "id": "00004366_027",
+   "corpus": "missed",
+   "title": "ABC 00004366 \u00b7 part 27",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 44648,
+   "faces": 32,
+   "types": {
+    "cylinder": 24,
+    "plane": 8
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 32,
+   "ours_types": {
+    "bspline": 2,
+    "cone": 2,
+    "cylinder": 20,
+    "plane": 7,
+    "revolution": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -1,
+    "cylinder": -4,
+    "cone": 2,
+    "bspline": 2,
+    "revolution": 1
+   },
+   "types_off": 10,
+   "groups": 32,
+   "group_types": {
+    "cylinder": 21,
+    "torus": 2,
+    "plane": 7,
+    "cone": 2
+   },
+   "ours_view": true,
+   "diag_mm": 34.10558964999522,
+   "tier": "analytic",
+   "paint_secs": 42.8,
+   "knit_secs": 9.1,
+   "zip_bytes": 112173,
+   "stl_bytes": 2232484
+  },
+  {
+   "id": "00004906_000",
+   "corpus": "missed",
+   "title": "ABC 00004906 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 20644,
+   "faces": 32,
+   "types": {
+    "cylinder": 22,
+    "plane": 10
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 29,
+   "ours_types": {
+    "cylinder": 19,
+    "plane": 8,
+    "torus": 2
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -2,
+    "cylinder": -3,
+    "torus": 2
+   },
+   "types_off": 7,
+   "groups": 29,
+   "group_types": {
+    "cylinder": 19,
+    "torus": 2,
+    "plane": 8
+   },
+   "ours_view": true,
+   "diag_mm": 38.618154367268296,
+   "tier": "analytic",
+   "paint_secs": 12.2,
+   "knit_secs": 1,
+   "zip_bytes": 55410,
+   "stl_bytes": 1032284
+  },
+  {
+   "id": "00009274_009",
+   "corpus": "missed",
+   "title": "ABC 00009274 \u00b7 part 9",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 5524,
+   "faces": 32,
+   "types": {
+    "cone": 4,
+    "cylinder": 14,
+    "plane": 14
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 32,
+   "ours_types": {
+    "cone": 10,
+    "cylinder": 8,
+    "plane": 14
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -6,
+    "cone": 6
+   },
+   "types_off": 12,
+   "groups": 32,
+   "group_types": {
+    "cylinder": 8,
+    "plane": 14,
+    "cone": 10
+   },
+   "ours_view": true,
+   "diag_mm": 130.48399298543336,
+   "tier": "analytic",
+   "paint_secs": 8.3,
+   "knit_secs": 2.7,
+   "zip_bytes": 63170,
+   "stl_bytes": 276284
+  },
+  {
+   "id": "00009276_011",
+   "corpus": "missed",
+   "title": "ABC 00009276 \u00b7 part 11",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 5612,
+   "faces": 32,
+   "types": {
+    "cone": 4,
+    "cylinder": 14,
+    "plane": 14
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 28,
+   "ours_types": {
+    "cone": 5,
+    "cylinder": 12,
+    "plane": 11
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -3,
+    "cylinder": -2,
+    "cone": 1
+   },
+   "types_off": 6,
+   "groups": 28,
+   "group_types": {
+    "cone": 5,
+    "cylinder": 12,
+    "plane": 11
+   },
+   "ours_view": true,
+   "diag_mm": 165.2348053016088,
+   "tier": "analytic",
+   "paint_secs": 9,
+   "knit_secs": 7.3,
+   "repaired": true,
+   "zip_bytes": 158547,
+   "stl_bytes": 280684
+  },
+  {
+   "id": "00001161_002",
+   "corpus": "missed",
+   "title": "ABC 00001161 \u00b7 part 2",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 25056,
+   "faces": 31,
+   "types": {
+    "cylinder": 7,
+    "plane": 24
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 31,
+   "ours_types": {
+    "cylinder": 6,
+    "plane": 24,
+    "torus": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    2,
+    2
+   ],
+   "type_diff": {
+    "cylinder": -1,
+    "torus": 1
+   },
+   "types_off": 2,
+   "groups": 31,
+   "group_types": {
+    "plane": 24,
+    "cylinder": 6,
+    "torus": 1
+   },
+   "ours_view": true,
+   "diag_mm": 167.46778944623352,
+   "tier": "analytic",
+   "paint_secs": 6.2,
+   "knit_secs": 1.1,
+   "zip_bytes": 42225,
+   "stl_bytes": 1252884
+  },
+  {
+   "id": "00002967_000",
+   "corpus": "missed",
+   "title": "ABC 00002967 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 54072,
+   "faces": 31,
+   "types": {
+    "cylinder": 8,
+    "plane": 23
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 31,
+   "ours_types": {
+    "cylinder": 7,
+    "plane": 23,
+    "torus": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -1,
+    "torus": 1
+   },
+   "types_off": 2,
+   "groups": 31,
+   "group_types": {
+    "plane": 23,
+    "cylinder": 7,
+    "torus": 1
+   },
+   "ours_view": true,
+   "diag_mm": 27.495454504335825,
+   "tier": "analytic",
+   "paint_secs": 17,
+   "knit_secs": 2.8,
+   "zip_bytes": 56275,
+   "stl_bytes": 2703684
+  },
+  {
+   "id": "00004002_001",
+   "corpus": "missed",
+   "title": "ABC 00004002 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 11446,
+   "faces": 31,
+   "types": {
+    "cylinder": 11,
+    "plane": 20
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 7 valid closed solids; face types differ",
+   "ours_faces": 11446,
+   "ours_types": {
+    "plane": 11446
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    7,
+    5
+   ],
+   "type_diff": {
+    "plane": 11426,
+    "cylinder": -11
+   },
+   "types_off": 11437,
+   "groups": 32,
+   "group_types": {
+    "plane": 20,
+    "cylinder": 12
+   },
+   "ours_view": false,
+   "diag_mm": 716.1129093959626,
+   "tier": "none",
+   "paint_secs": 6.8,
+   "knit_secs": 3.2,
+   "repaired": true,
+   "zip_bytes": 8888,
+   "stl_bytes": 572384
+  },
+  {
+   "id": "00002303_003",
+   "corpus": "missed",
+   "title": "ABC 00002303 \u00b7 part 3",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 41222,
+   "faces": 30,
+   "types": {
+    "cylinder": 14,
+    "plane": 16
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 37,
+   "ours_types": {
+    "cone": 1,
+    "cylinder": 14,
+    "plane": 22
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 6,
+    "cone": 1
+   },
+   "types_off": 7,
+   "groups": 36,
+   "group_types": {
+    "cylinder": 14,
+    "plane": 21,
+    "cone": 1
+   },
+   "ours_view": true,
+   "diag_mm": 103.71113762864341,
+   "tier": "analytic",
+   "paint_secs": 14.8,
+   "knit_secs": 3,
+   "zip_bytes": 90061,
+   "stl_bytes": 2061184
+  },
+  {
+   "id": "00002299_000",
+   "corpus": "missed",
+   "title": "ABC 00002299 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 40858,
+   "faces": 28,
+   "types": {
+    "cylinder": 13,
+    "plane": 11,
+    "torus": 4
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 490,
+   "ours_types": {
+    "bspline": 1,
+    "cylinder": 12,
+    "plane": 473,
+    "torus": 4
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 462,
+    "cylinder": -1,
+    "bspline": 1
+   },
+   "types_off": 464,
+   "groups": 30,
+   "group_types": {
+    "plane": 10,
+    "cylinder": 13,
+    "torus": 6,
+    "cone": 1
+   },
+   "ours_view": false,
+   "diag_mm": 36.568558020367384,
+   "tier": "hybrid",
+   "paint_secs": 16.2,
+   "knit_secs": 23.7,
+   "repaired": true,
+   "zip_bytes": 9476,
+   "stl_bytes": 2042984
+  },
+  {
+   "id": "00004988_052",
+   "corpus": "missed",
+   "title": "ABC 00004988 \u00b7 part 52",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 54354,
+   "faces": 28,
+   "types": {
+    "cylinder": 10,
+    "plane": 18
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 30,
+   "ours_types": {
+    "bspline": 6,
+    "cylinder": 9,
+    "plane": 15
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -3,
+    "cylinder": -1,
+    "bspline": 6
+   },
+   "types_off": 10,
+   "groups": 30,
+   "group_types": {
+    "plane": 18,
+    "cylinder": 11,
+    "cone": 1
+   },
+   "ours_view": true,
+   "diag_mm": 39.057650036881284,
+   "tier": "analytic",
+   "paint_secs": 33,
+   "knit_secs": 12,
+   "zip_bytes": 138188,
+   "stl_bytes": 2717784
+  },
+  {
+   "id": "00007663_000",
+   "corpus": "missed",
+   "title": "ABC 00007663 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 32086,
+   "faces": 27,
+   "types": {
+    "cylinder": 14,
+    "plane": 13
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 83,
+   "ours_types": {
+    "cylinder": 10,
+    "plane": 73
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 60,
+    "cylinder": -4
+   },
+   "types_off": 64,
+   "groups": 83,
+   "group_types": {
+    "plane": 73,
+    "cylinder": 10
+   },
+   "ours_view": true,
+   "diag_mm": 282.98586566046015,
+   "tier": "analytic",
+   "paint_secs": 7.5,
+   "knit_secs": 2,
+   "zip_bytes": 65940,
+   "stl_bytes": 1604384
+  },
+  {
+   "id": "00007996_019",
+   "corpus": "missed",
+   "title": "ABC 00007996 \u00b7 part 19",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 18876,
+   "faces": 27,
+   "types": {
+    "bspline": 4,
+    "cylinder": 8,
+    "plane": 14,
+    "torus": 1
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 32,
+   "ours_types": {
+    "cone": 2,
+    "cylinder": 6,
+    "plane": 13,
+    "revolution": 1,
+    "torus": 10
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -1,
+    "cylinder": -2,
+    "cone": 2,
+    "torus": 9,
+    "bspline": -4,
+    "revolution": 1
+   },
+   "types_off": 19,
+   "groups": 32,
+   "group_types": {
+    "plane": 12,
+    "cylinder": 6,
+    "torus": 8,
+    "cone": 6,
+    "none": 1
+   },
+   "ours_view": true,
+   "diag_mm": 22.109118419454447,
+   "tier": "analytic",
+   "paint_secs": 14.6,
+   "knit_secs": 28.9,
+   "repaired": true,
+   "zip_bytes": 152510,
+   "stl_bytes": 943884
+  },
+  {
+   "id": "00000829_000",
+   "corpus": "missed",
+   "title": "ABC 00000829 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 42016,
+   "faces": 26,
+   "types": {
+    "cylinder": 8,
+    "plane": 18
+   },
+   "reason": "a face is more than the tolerance off",
+   "detail": "a face is 1.15 mm off",
+   "ours_faces": 26,
+   "ours_types": {
+    "cylinder": 8,
+    "plane": 18
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {},
+   "types_off": 0,
+   "groups": 26,
+   "group_types": {
+    "plane": 18,
+    "cylinder": 8
+   },
+   "ours_view": true,
+   "max_dev_mm": 1.1539764009921312,
+   "diag_mm": 24.2533731550757,
+   "tier": "analytic",
+   "paint_secs": 13.1,
+   "knit_secs": 1.4,
+   "zip_bytes": 30705,
+   "stl_bytes": 2100884
+  },
+  {
+   "id": "00003819_009",
+   "corpus": "missed",
+   "title": "ABC 00003819 \u00b7 part 9",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 14124,
+   "faces": 26,
+   "types": {
+    "cylinder": 14,
+    "plane": 11,
+    "torus": 1
+   },
+   "reason": "no export",
+   "ours_view": false,
+   "diag_mm": 140.15948736670927,
+   "zip_bytes": 12025,
+   "stl_bytes": 706284
+  },
+  {
+   "id": "00004757_003",
+   "corpus": "missed",
+   "title": "ABC 00004757 \u00b7 part 3",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 32978,
+   "faces": 26,
+   "types": {
+    "plane": 26
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 5 valid closed solids; face types differ",
+   "ours_faces": 32978,
+   "ours_types": {
+    "plane": 32978
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    5,
+    2
+   ],
+   "type_diff": {
+    "plane": 32952
+   },
+   "types_off": 32952,
+   "groups": 26,
+   "group_types": {
+    "plane": 26
+   },
+   "ours_view": false,
+   "diag_mm": 1719.0477419561366,
+   "tier": "none",
+   "paint_secs": 8.5,
+   "knit_secs": 10.6,
+   "repaired": true,
+   "zip_bytes": 8256,
+   "stl_bytes": 1648984
+  },
+  {
+   "id": "00006879_006",
+   "corpus": "missed",
+   "title": "ABC 00006879 \u00b7 part 6",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 8094,
+   "faces": 26,
+   "types": {
+    "cylinder": 10,
+    "plane": 16
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 49,
+   "ours_types": {
+    "cylinder": 28,
+    "plane": 20,
+    "torus": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 4,
+    "cylinder": 18,
+    "torus": 1
+   },
+   "types_off": 23,
+   "groups": 49,
+   "group_types": {
+    "plane": 21,
+    "cylinder": 27,
+    "torus": 3,
+    "none": 4
+   },
+   "ours_view": true,
+   "diag_mm": 341.44545707975095,
+   "tier": "analytic",
+   "paint_secs": 8.2,
+   "knit_secs": 7.3,
+   "repaired": true,
+   "zip_bytes": 125217,
+   "stl_bytes": 404784
+  },
+  {
+   "id": "00001439_023",
+   "corpus": "missed",
+   "title": "ABC 00001439 \u00b7 part 23",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 12494,
+   "faces": 25,
+   "types": {
+    "cone": 10,
+    "cylinder": 5,
+    "plane": 10
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 5 valid closed solids; face types differ",
+   "ours_faces": 10594,
+   "ours_types": {
+    "cylinder": 4,
+    "plane": 10590
+   },
+   "ours_valid": false,
+   "ours_solids": [
+    5,
+    5
+   ],
+   "type_diff": {
+    "plane": 10580,
+    "cylinder": -1,
+    "cone": -10
+   },
+   "types_off": 10591,
+   "groups": 140,
+   "group_types": {
+    "plane": 101,
+    "cone": 11,
+    "none": 18,
+    "cylinder": 10
+   },
+   "ours_view": false,
+   "diag_mm": 491.2331424413468,
+   "tier": "hybrid",
+   "paint_secs": 9.9,
+   "knit_secs": 47.1,
+   "repaired": true,
+   "zip_bytes": 6855,
+   "stl_bytes": 624784
+  },
+  {
+   "id": "00004020_016",
+   "corpus": "missed",
+   "title": "ABC 00004020 \u00b7 part 16",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 53228,
+   "faces": 25,
+   "types": {
+    "cone": 4,
+    "cylinder": 6,
+    "plane": 10,
+    "torus": 5
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 1 valid closed solid; face types differ",
+   "ours_faces": 32,
+   "ours_types": {
+    "bspline": 1,
+    "cone": 4,
+    "cylinder": 6,
+    "plane": 12,
+    "torus": 9
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    2
+   ],
+   "type_diff": {
+    "plane": 2,
+    "torus": 4,
+    "bspline": 1
+   },
+   "types_off": 7,
+   "groups": 31,
+   "group_types": {
+    "plane": 12,
+    "torus": 9,
+    "cylinder": 6,
+    "cone": 4
+   },
+   "ours_view": true,
+   "diag_mm": 34.395967285312416,
+   "tier": "analytic",
+   "paint_secs": 41.9,
+   "knit_secs": 24.7,
+   "zip_bytes": 195964,
+   "stl_bytes": 2661484
+  },
+  {
+   "id": "00007287_001",
+   "corpus": "missed",
+   "title": "ABC 00007287 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 53228,
+   "faces": 25,
+   "types": {
+    "cone": 4,
+    "cylinder": 6,
+    "plane": 10,
+    "torus": 5
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 1 valid closed solid; face types differ",
+   "ours_faces": 32,
+   "ours_types": {
+    "bspline": 1,
+    "cone": 4,
+    "cylinder": 6,
+    "plane": 12,
+    "torus": 9
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    2
+   ],
+   "type_diff": {
+    "plane": 2,
+    "torus": 4,
+    "bspline": 1
+   },
+   "types_off": 7,
+   "groups": 31,
+   "group_types": {
+    "plane": 12,
+    "torus": 9,
+    "cylinder": 6,
+    "cone": 4
+   },
+   "ours_view": true,
+   "diag_mm": 34.395967285312416,
+   "tier": "analytic",
+   "paint_secs": 42.2,
+   "knit_secs": 24.8,
+   "zip_bytes": 195942,
+   "stl_bytes": 2661484
+  },
+  {
+   "id": "00004361_022",
+   "corpus": "missed",
+   "title": "ABC 00004361 \u00b7 part 22",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 51386,
+   "faces": 24,
+   "types": {
+    "cylinder": 22,
+    "plane": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 24,
+   "ours_types": {
+    "bspline": 8,
+    "cylinder": 12,
+    "plane": 2,
+    "torus": 2
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -10,
+    "torus": 2,
+    "bspline": 8
+   },
+   "types_off": 20,
+   "groups": 24,
+   "group_types": {
+    "cylinder": 15,
+    "torus": 7,
+    "plane": 2
+   },
+   "ours_view": true,
+   "diag_mm": 29.922720439074443,
+   "tier": "analytic",
+   "paint_secs": 61.2,
+   "knit_secs": 36.1,
+   "zip_bytes": 185462,
+   "stl_bytes": 2569384
+  },
+  {
+   "id": "00007111_000",
+   "corpus": "missed",
+   "title": "ABC 00007111 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 42646,
+   "faces": 23,
+   "types": {
+    "bspline": 4,
+    "cylinder": 6,
+    "plane": 13
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 5528,
+   "ours_types": {
+    "bspline": 3,
+    "cylinder": 6,
+    "plane": 5519
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 5506,
+    "bspline": -1
+   },
+   "types_off": 5507,
+   "groups": 38,
+   "group_types": {
+    "plane": 23,
+    "cylinder": 7,
+    "cone": 8
+   },
+   "ours_view": false,
+   "diag_mm": 124.43407925998409,
+   "tier": "hybrid",
+   "paint_secs": 15.1,
+   "knit_secs": 107,
+   "repaired": true,
+   "zip_bytes": 9962,
+   "stl_bytes": 2132384
+  },
+  {
+   "id": "00004480_001",
+   "corpus": "missed",
+   "title": "ABC 00004480 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 30542,
+   "faces": 22,
+   "types": {
+    "cylinder": 6,
+    "plane": 16
+   },
+   "reason": "a face is more than the tolerance off",
+   "detail": "a face is 0.00133 mm off",
+   "ours_faces": 22,
+   "ours_types": {
+    "cylinder": 6,
+    "plane": 16
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {},
+   "types_off": 0,
+   "groups": 22,
+   "group_types": {
+    "cylinder": 6,
+    "plane": 16
+   },
+   "ours_view": true,
+   "max_dev_mm": 0.0013268894598492704,
+   "diag_mm": 53.22269874899112,
+   "tier": "analytic",
+   "paint_secs": 8.9,
+   "knit_secs": 1.5,
+   "zip_bytes": 60257,
+   "stl_bytes": 1527184
+  },
+  {
+   "id": "00008272_005",
+   "corpus": "missed",
+   "title": "ABC 00008272 \u00b7 part 5",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 3078,
+   "faces": 22,
+   "types": {
+    "cylinder": 10,
+    "plane": 12
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 44,
+   "ours_types": {
+    "cylinder": 14,
+    "plane": 30
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 18,
+    "cylinder": 4
+   },
+   "types_off": 22,
+   "groups": 49,
+   "group_types": {
+    "plane": 35,
+    "cylinder": 14
+   },
+   "ours_view": true,
+   "diag_mm": 187.13364229555265,
+   "tier": "analytic",
+   "paint_secs": 4.4,
+   "knit_secs": 3.1,
+   "zip_bytes": 56557,
+   "stl_bytes": 153984
+  },
+  {
+   "id": "00000157_000",
+   "corpus": "missed",
+   "title": "ABC 00000157 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 38760,
+   "faces": 21,
+   "types": {
+    "cone": 2,
+    "cylinder": 3,
+    "plane": 16
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 1 valid closed solid; face types differ",
+   "ours_faces": 26,
+   "ours_types": {
+    "cone": 2,
+    "cylinder": 3,
+    "plane": 20,
+    "torus": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    2
+   ],
+   "type_diff": {
+    "plane": 4,
+    "torus": 1
+   },
+   "types_off": 5,
+   "groups": 25,
+   "group_types": {
+    "plane": 19,
+    "cylinder": 3,
+    "cone": 2,
+    "torus": 1
+   },
+   "ours_view": true,
+   "diag_mm": 38.84584954406327,
+   "tier": "analytic",
+   "paint_secs": 14.8,
+   "knit_secs": 4,
+   "zip_bytes": 77993,
+   "stl_bytes": 1938084
+  },
+  {
+   "id": "00006820_000",
+   "corpus": "missed",
+   "title": "ABC 00006820 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 30878,
+   "faces": 21,
+   "types": {
+    "cylinder": 9,
+    "plane": 12
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 22,
+   "ours_types": {
+    "cylinder": 9,
+    "plane": 13
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 1
+   },
+   "types_off": 1,
+   "groups": 23,
+   "group_types": {
+    "cylinder": 8,
+    "plane": 14,
+    "torus": 1
+   },
+   "ours_view": true,
+   "diag_mm": 131.27452183116114,
+   "tier": "analytic",
+   "paint_secs": 20,
+   "knit_secs": 7.8,
+   "repaired": true,
+   "zip_bytes": 31980,
+   "stl_bytes": 1543984
+  },
+  {
+   "id": "00009738_015",
+   "corpus": "missed",
+   "title": "ABC 00009738 \u00b7 part 15",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 31464,
+   "faces": 21,
+   "types": {
+    "cone": 8,
+    "cylinder": 3,
+    "plane": 10
+   },
+   "reason": "a face is more than the tolerance off",
+   "detail": "a face is 0.00676 mm off",
+   "ours_faces": 21,
+   "ours_types": {
+    "cone": 8,
+    "cylinder": 3,
+    "plane": 10
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {},
+   "types_off": 0,
+   "groups": 21,
+   "group_types": {
+    "cone": 8,
+    "plane": 10,
+    "cylinder": 3
+   },
+   "ours_view": true,
+   "max_dev_mm": 0.006760610558170268,
+   "diag_mm": 19.914433147074664,
+   "tier": "analytic",
+   "paint_secs": 18.8,
+   "knit_secs": 2,
+   "zip_bytes": 55703,
+   "stl_bytes": 1573284
+  },
+  {
+   "id": "00000848_008",
+   "corpus": "missed",
+   "title": "ABC 00000848 \u00b7 part 8",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 9084,
+   "faces": 20,
+   "types": {
+    "cylinder": 5,
+    "plane": 15
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 35,
+   "ours_types": {
+    "plane": 31,
+    "torus": 4
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 16,
+    "cylinder": -5,
+    "torus": 4
+   },
+   "types_off": 25,
+   "groups": 27,
+   "group_types": {
+    "plane": 19,
+    "torus": 8
+   },
+   "ours_view": true,
+   "diag_mm": 952.3213368110136,
+   "tier": "hybrid",
+   "paint_secs": 4.2,
+   "knit_secs": 3.7,
+   "repaired": true,
+   "zip_bytes": 46719,
+   "stl_bytes": 454284
+  },
+  {
+   "id": "00001906_002",
+   "corpus": "missed",
+   "title": "ABC 00001906 \u00b7 part 2",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 20042,
+   "faces": 20,
+   "types": {
+    "cylinder": 8,
+    "plane": 12
+   },
+   "reason": "a face is more than the tolerance off",
+   "detail": "a face is 0.0176 mm off",
+   "ours_faces": 20,
+   "ours_types": {
+    "cylinder": 8,
+    "plane": 12
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {},
+   "types_off": 0,
+   "groups": 20,
+   "group_types": {
+    "plane": 12,
+    "cylinder": 8
+   },
+   "ours_view": true,
+   "max_dev_mm": 0.017595452548144278,
+   "diag_mm": 81.07349321535368,
+   "tier": "analytic",
+   "paint_secs": 5.2,
+   "knit_secs": 0.7,
+   "zip_bytes": 26871,
+   "stl_bytes": 1002184
+  },
+  {
+   "id": "00004497_000",
+   "corpus": "missed",
+   "title": "ABC 00004497 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 18606,
+   "faces": 20,
+   "types": {
+    "cylinder": 7,
+    "plane": 13
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 20,
+   "ours_types": {
+    "cone": 2,
+    "cylinder": 6,
+    "plane": 12
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -1,
+    "cylinder": -1,
+    "cone": 2
+   },
+   "types_off": 4,
+   "groups": 20,
+   "group_types": {
+    "plane": 12,
+    "cone": 2,
+    "cylinder": 6
+   },
+   "ours_view": true,
+   "diag_mm": 37.198925006220314,
+   "tier": "analytic",
+   "paint_secs": 16,
+   "knit_secs": 0.9,
+   "zip_bytes": 41725,
+   "stl_bytes": 930384
+  },
+  {
+   "id": "00004509_000",
+   "corpus": "missed",
+   "title": "ABC 00004509 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 30308,
+   "faces": 20,
+   "types": {
+    "cone": 2,
+    "cylinder": 8,
+    "plane": 10
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 20,
+   "ours_types": {
+    "bspline": 1,
+    "cone": 2,
+    "cylinder": 7,
+    "plane": 9,
+    "torus": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -1,
+    "cylinder": -1,
+    "torus": 1,
+    "bspline": 1
+   },
+   "types_off": 4,
+   "groups": 20,
+   "group_types": {
+    "plane": 10,
+    "cylinder": 7,
+    "cone": 2,
+    "torus": 1
+   },
+   "ours_view": true,
+   "diag_mm": 55.821556093670026,
+   "tier": "analytic",
+   "paint_secs": 21.5,
+   "knit_secs": 7.4,
+   "zip_bytes": 98983,
+   "stl_bytes": 1515484
+  },
+  {
+   "id": "00006553_005",
+   "corpus": "missed",
+   "title": "ABC 00006553 \u00b7 part 5",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 17552,
+   "faces": 20,
+   "types": {
+    "cone": 4,
+    "cylinder": 7,
+    "plane": 9
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 22,
+   "ours_types": {
+    "cone": 4,
+    "cylinder": 7,
+    "plane": 11
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 2
+   },
+   "types_off": 2,
+   "groups": 22,
+   "group_types": {
+    "cone": 4,
+    "plane": 11,
+    "cylinder": 7
+   },
+   "ours_view": true,
+   "diag_mm": 43.23770451130793,
+   "tier": "analytic",
+   "paint_secs": 10.6,
+   "knit_secs": 0.9,
+   "painted": "p-00006553_005",
+   "zip_bytes": 28173,
+   "stl_bytes": 877684
+  },
+  {
+   "id": "00008408_000",
+   "corpus": "missed",
+   "title": "ABC 00008408 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 27494,
+   "faces": 20,
+   "types": {
+    "plane": 20
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 2 valid closed solids; face types differ",
+   "ours_faces": 27494,
+   "ours_types": {
+    "plane": 27494
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    2,
+    0
+   ],
+   "type_diff": {
+    "plane": 27474
+   },
+   "types_off": 27474,
+   "groups": 100,
+   "group_types": {
+    "plane": 114
+   },
+   "ours_view": false,
+   "diag_mm": 1539.1645528440163,
+   "tier": "none",
+   "paint_secs": 4.8,
+   "knit_secs": 7.1,
+   "repaired": true,
+   "zip_bytes": 11993,
+   "stl_bytes": 1374784
+  },
+  {
+   "id": "00006897_024",
+   "corpus": "missed",
+   "title": "ABC 00006897 \u00b7 part 24",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 22888,
+   "faces": 19,
+   "types": {
+    "cylinder": 13,
+    "plane": 6
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 67,
+   "ours_types": {
+    "cone": 6,
+    "cylinder": 38,
+    "plane": 18,
+    "torus": 5
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 12,
+    "cylinder": 25,
+    "cone": 6,
+    "torus": 5
+   },
+   "types_off": 48,
+   "groups": 67,
+   "group_types": {
+    "plane": 32,
+    "cylinder": 36,
+    "torus": 13,
+    "none": 7,
+    "cone": 6
+   },
+   "ours_view": true,
+   "diag_mm": 338.53360273568114,
+   "tier": "analytic",
+   "paint_secs": 9.3,
+   "knit_secs": 19.5,
+   "repaired": true,
+   "zip_bytes": 238830,
+   "stl_bytes": 1144484
+  },
+  {
+   "id": "00009891_026",
+   "corpus": "missed",
+   "title": "ABC 00009891 \u00b7 part 26",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 27186,
+   "faces": 19,
+   "types": {
+    "cylinder": 6,
+    "plane": 13
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 18,
+   "ours_types": {
+    "cylinder": 6,
+    "plane": 12
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -1
+   },
+   "types_off": 1,
+   "groups": 18,
+   "group_types": {
+    "cylinder": 6,
+    "plane": 12
+   },
+   "ours_view": true,
+   "diag_mm": 38.88444449905386,
+   "tier": "analytic",
+   "paint_secs": 8.3,
+   "knit_secs": 0.8,
+   "painted": "p-00009891_026",
+   "zip_bytes": 22772,
+   "stl_bytes": 1359384
+  },
+  {
+   "id": "00000909_002",
+   "corpus": "missed",
+   "title": "ABC 00000909 \u00b7 part 2",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 17188,
+   "faces": 17,
+   "types": {
+    "plane": 17
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 2 valid closed solids; face types differ",
+   "ours_faces": 17188,
+   "ours_types": {
+    "plane": 17188
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    2,
+    0
+   ],
+   "type_diff": {
+    "plane": 17171
+   },
+   "types_off": 17171,
+   "groups": 1575,
+   "group_types": {
+    "plane": 314
+   },
+   "ours_view": false,
+   "diag_mm": 179.036309403428,
+   "tier": "none",
+   "paint_secs": 7.1,
+   "knit_secs": 23.7,
+   "repaired": true,
+   "zip_bytes": 6503,
+   "stl_bytes": 859484
+  },
+  {
+   "id": "00007811_003",
+   "corpus": "missed",
+   "title": "ABC 00007811 \u00b7 part 3",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 10254,
+   "faces": 16,
+   "types": {
+    "cylinder": 7,
+    "plane": 9
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 116,
+   "ours_types": {
+    "cylinder": 2,
+    "plane": 114
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 105,
+    "cylinder": -5
+   },
+   "types_off": 110,
+   "groups": 52,
+   "group_types": {
+    "plane": 34,
+    "torus": 23,
+    "cylinder": 2
+   },
+   "ours_view": false,
+   "diag_mm": 403.3472451736841,
+   "tier": "hybrid",
+   "paint_secs": 5.1,
+   "knit_secs": 10.4,
+   "repaired": true,
+   "zip_bytes": 6429,
+   "stl_bytes": 512784
+  },
+  {
+   "id": "00005245_012",
+   "corpus": "missed",
+   "title": "ABC 00005245 \u00b7 part 12",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 27152,
+   "faces": 14,
+   "types": {
+    "bspline": 10,
+    "plane": 2,
+    "torus": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 27152,
+   "ours_types": {
+    "plane": 27152
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 27150,
+    "torus": -2,
+    "bspline": -10
+   },
+   "types_off": 27162,
+   "groups": 9,
+   "group_types": {
+    "bspline": 3,
+    "plane": 2
+   },
+   "ours_view": false,
+   "diag_mm": 9.181584414759978,
+   "tier": "faceted",
+   "paint_secs": 16.1,
+   "knit_secs": 148.2,
+   "repaired": true,
+   "zip_bytes": 12094,
+   "stl_bytes": 1357684
+  },
+  {
+   "id": "00002800_000",
+   "corpus": "missed",
+   "title": "ABC 00002800 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 12802,
+   "faces": 13,
+   "types": {
+    "cylinder": 3,
+    "plane": 4,
+    "torus": 6
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 17,
+   "ours_types": {
+    "cone": 3,
+    "cylinder": 3,
+    "plane": 4,
+    "sphere": 2,
+    "torus": 5
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cone": 3,
+    "sphere": 2,
+    "torus": -1
+   },
+   "types_off": 6,
+   "groups": 17,
+   "group_types": {
+    "torus": 7,
+    "cone": 5,
+    "cylinder": 3,
+    "plane": 4
+   },
+   "ours_view": true,
+   "diag_mm": 95.84524837276848,
+   "tier": "analytic",
+   "paint_secs": 7.9,
+   "knit_secs": 6.3,
+   "repaired": true,
+   "zip_bytes": 64029,
+   "stl_bytes": 640184
+  },
+  {
+   "id": "00008022_013",
+   "corpus": "missed",
+   "title": "ABC 00008022 \u00b7 part 13",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 10126,
+   "faces": 13,
+   "types": {
+    "cylinder": 10,
+    "plane": 3
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 13,
+   "ours_types": {
+    "cone": 2,
+    "cylinder": 8,
+    "plane": 3
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -2,
+    "cone": 2
+   },
+   "types_off": 4,
+   "groups": 13,
+   "group_types": {
+    "cylinder": 8,
+    "cone": 2,
+    "plane": 3
+   },
+   "ours_view": true,
+   "diag_mm": 210.70874973383147,
+   "tier": "analytic",
+   "paint_secs": 6.9,
+   "knit_secs": 0.7,
+   "zip_bytes": 53129,
+   "stl_bytes": 506384
+  },
+  {
+   "id": "00006954_000",
+   "corpus": "missed",
+   "title": "ABC 00006954 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 49864,
+   "faces": 11,
+   "types": {
+    "cylinder": 2,
+    "plane": 9
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 1 valid closed solid; face types differ",
+   "ours_faces": 19,
+   "ours_types": {
+    "cylinder": 2,
+    "plane": 17
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    5
+   ],
+   "type_diff": {
+    "plane": 8
+   },
+   "types_off": 8,
+   "groups": 15,
+   "group_types": {
+    "cylinder": 2,
+    "plane": 13
+   },
+   "ours_view": true,
+   "diag_mm": 189.50412601961523,
+   "tier": "analytic",
+   "paint_secs": 9.7,
+   "knit_secs": 1.7,
+   "zip_bytes": 20903,
+   "stl_bytes": 2493284
+  },
+  {
+   "id": "00008269_002",
+   "corpus": "missed",
+   "title": "ABC 00008269 \u00b7 part 2",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 25278,
+   "faces": 11,
+   "types": {
+    "cylinder": 5,
+    "plane": 6
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 56,
+   "ours_types": {
+    "cylinder": 1,
+    "plane": 55
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 49,
+    "cylinder": -4
+   },
+   "types_off": 53,
+   "groups": 56,
+   "group_types": {
+    "plane": 55,
+    "cylinder": 1
+   },
+   "ours_view": true,
+   "diag_mm": 205.91262737394214,
+   "tier": "analytic",
+   "paint_secs": 2.9,
+   "knit_secs": 1.1,
+   "zip_bytes": 35194,
+   "stl_bytes": 1263984
+  },
+  {
+   "id": "00004560_004",
+   "corpus": "missed",
+   "title": "ABC 00004560 \u00b7 part 4",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 29188,
+   "faces": 10,
+   "types": {
+    "bspline": 6,
+    "plane": 4
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 28611,
+   "ours_types": {
+    "plane": 28611
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 28607,
+    "bspline": -6
+   },
+   "types_off": 28613,
+   "groups": 7,
+   "group_types": {
+    "bspline": 2,
+    "plane": 7
+   },
+   "ours_view": false,
+   "diag_mm": 14.890509665168201,
+   "tier": "hybrid",
+   "paint_secs": 32.6,
+   "knit_secs": 141.2,
+   "repaired": true,
+   "zip_bytes": 64182,
+   "stl_bytes": 1459484
+  },
+  {
+   "id": "00006232_042",
+   "corpus": "missed",
+   "title": "ABC 00006232 \u00b7 part 42",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 29038,
+   "faces": 10,
+   "types": {
+    "bspline": 4,
+    "plane": 6
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 2399,
+   "ours_types": {
+    "bspline": 2,
+    "cylinder": 2,
+    "plane": 2395
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 2389,
+    "cylinder": 2,
+    "bspline": -2
+   },
+   "types_off": 2393,
+   "groups": 16,
+   "group_types": {
+    "plane": 9,
+    "torus": 1,
+    "cylinder": 4,
+    "cone": 2
+   },
+   "ours_view": false,
+   "diag_mm": 393.99767372055396,
+   "tier": "hybrid",
+   "paint_secs": 17.7,
+   "knit_secs": 58.9,
+   "repaired": true,
+   "zip_bytes": 12184,
+   "stl_bytes": 1451984
+  },
+  {
+   "id": "00007313_000",
+   "corpus": "missed",
+   "title": "ABC 00007313 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 27862,
+   "faces": 10,
+   "types": {
+    "cone": 2,
+    "cylinder": 4,
+    "plane": 3,
+    "sphere": 1
+   },
+   "reason": "a face is more than the tolerance off",
+   "detail": "a face is 0.00742 mm off",
+   "ours_faces": 10,
+   "ours_types": {
+    "cone": 2,
+    "cylinder": 4,
+    "plane": 3,
+    "sphere": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {},
+   "types_off": 0,
+   "groups": 10,
+   "group_types": {
+    "plane": 3,
+    "cylinder": 4,
+    "sphere": 1,
+    "cone": 2
+   },
+   "ours_view": true,
+   "max_dev_mm": 0.007423384819687998,
+   "diag_mm": 74.11709582789113,
+   "tier": "analytic",
+   "paint_secs": 15.2,
+   "knit_secs": 1,
+   "zip_bytes": 12845,
+   "stl_bytes": 1393184
+  },
+  {
+   "id": "00009841_002",
+   "corpus": "missed",
+   "title": "ABC 00009841 \u00b7 part 2",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 3980,
+   "faces": 10,
+   "types": {
+    "cylinder": 4,
+    "plane": 6
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 10,
+   "ours_types": {
+    "cone": 1,
+    "cylinder": 3,
+    "plane": 6
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -1,
+    "cone": 1
+   },
+   "types_off": 2,
+   "groups": 10,
+   "group_types": {
+    "plane": 6,
+    "cylinder": 3,
+    "cone": 1
+   },
+   "ours_view": true,
+   "diag_mm": 126.37616806930015,
+   "tier": "analytic",
+   "paint_secs": 2.2,
+   "knit_secs": 0.4,
+   "zip_bytes": 23449,
+   "stl_bytes": 199084
+  },
+  {
+   "id": "00001168_001",
+   "corpus": "missed",
+   "title": "ABC 00001168 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 55602,
+   "faces": 9,
+   "types": {
+    "cylinder": 3,
+    "plane": 4,
+    "torus": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 8,
+   "ours_types": {
+    "cylinder": 3,
+    "plane": 3,
+    "torus": 2
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": -1
+   },
+   "types_off": 1,
+   "groups": 8,
+   "group_types": {
+    "cylinder": 3,
+    "plane": 3,
+    "torus": 2
+   },
+   "ours_view": true,
+   "diag_mm": 60.62366496593797,
+   "tier": "analytic",
+   "paint_secs": 27.5,
+   "knit_secs": 2.4,
+   "zip_bytes": 9711,
+   "stl_bytes": 2780184
+  },
+  {
+   "id": "00007852_000",
+   "corpus": "missed",
+   "title": "ABC 00007852 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 12888,
+   "faces": 8,
+   "types": {
+    "extrusion": 1,
+    "plane": 7
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 14,
+   "ours_types": {
+    "bspline": 5,
+    "cone": 1,
+    "cylinder": 1,
+    "plane": 7
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": 1,
+    "cone": 1,
+    "bspline": 5,
+    "extrusion": -1
+   },
+   "types_off": 8,
+   "groups": 14,
+   "group_types": {
+    "cone": 5,
+    "cylinder": 2,
+    "plane": 7
+   },
+   "ours_view": true,
+   "diag_mm": 271.0261094350982,
+   "tier": "analytic",
+   "paint_secs": 8.4,
+   "knit_secs": 4.8,
+   "zip_bytes": 67575,
+   "stl_bytes": 644484
+  },
+  {
+   "id": "00007881_009",
+   "corpus": "missed",
+   "title": "ABC 00007881 \u00b7 part 9",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 32956,
+   "faces": 8,
+   "types": {
+    "cylinder": 3,
+    "plane": 3,
+    "torus": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 6,
+   "ours_types": {
+    "bspline": 2,
+    "cylinder": 1,
+    "plane": 3
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -2,
+    "torus": -2,
+    "bspline": 2
+   },
+   "types_off": 6,
+   "groups": 6,
+   "group_types": {
+    "cylinder": 1,
+    "bspline": 2,
+    "plane": 3
+   },
+   "ours_view": true,
+   "diag_mm": 38.78863016700642,
+   "tier": "analytic",
+   "paint_secs": 14,
+   "knit_secs": 13.7,
+   "zip_bytes": 204157,
+   "stl_bytes": 1647884
+  },
+  {
+   "id": "00004062_001",
+   "corpus": "missed",
+   "title": "ABC 00004062 \u00b7 part 1",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 24246,
+   "faces": 7,
+   "types": {
+    "cylinder": 3,
+    "plane": 4
+   },
+   "reason": "not the same solids",
+   "detail": "export is not 2 valid closed solids; face types differ",
+   "ours_faces": 24246,
+   "ours_types": {
+    "plane": 24246
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    2,
+    0
+   ],
+   "type_diff": {
+    "plane": 24242,
+    "cylinder": -3
+   },
+   "types_off": 24245,
+   "groups": 6,
+   "group_types": {
+    "cylinder": 3,
+    "plane": 4
+   },
+   "ours_view": false,
+   "diag_mm": 39.6692800715871,
+   "tier": "none",
+   "paint_secs": 3.9,
+   "knit_secs": 13,
+   "repaired": true,
+   "zip_bytes": 3345,
+   "stl_bytes": 1212384
+  },
+  {
+   "id": "00000290_003",
+   "corpus": "missed",
+   "title": "ABC 00000290 \u00b7 part 3",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 9270,
+   "faces": 6,
+   "types": {
+    "bspline": 2,
+    "cylinder": 2,
+    "plane": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 8,
+   "ours_types": {
+    "cone": 1,
+    "cylinder": 2,
+    "plane": 3,
+    "revolution": 1,
+    "sphere": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 1,
+    "cone": 1,
+    "sphere": 1,
+    "bspline": -2,
+    "revolution": 1
+   },
+   "types_off": 6,
+   "groups": 8,
+   "group_types": {
+    "cylinder": 2,
+    "sphere": 1,
+    "cone": 1,
+    "plane": 3,
+    "torus": 1
+   },
+   "ours_view": true,
+   "diag_mm": 222.77190161457054,
+   "tier": "analytic",
+   "paint_secs": 4.5,
+   "knit_secs": 0.8,
+   "zip_bytes": 76158,
+   "stl_bytes": 463584
+  },
+  {
+   "id": "00002618_000",
+   "corpus": "missed",
+   "title": "ABC 00002618 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 34052,
+   "faces": 6,
+   "types": {
+    "cylinder": 3,
+    "plane": 2,
+    "torus": 1
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 9,
+   "ours_types": {
+    "bspline": 5,
+    "cylinder": 2,
+    "plane": 2
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -1,
+    "torus": -1,
+    "bspline": 5
+   },
+   "types_off": 7,
+   "groups": 9,
+   "group_types": {
+    "plane": 2,
+    "cylinder": 3,
+    "cone": 3,
+    "torus": 1
+   },
+   "ours_view": true,
+   "diag_mm": 74.82017116505514,
+   "tier": "analytic",
+   "paint_secs": 71.2,
+   "knit_secs": 24.3,
+   "painted": "p-00002618_000",
+   "zip_bytes": 222768,
+   "stl_bytes": 1702684
+  },
+  {
+   "id": "00006340_000",
+   "corpus": "missed",
+   "title": "ABC 00006340 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 18248,
+   "faces": 6,
+   "types": {
+    "bspline": 5,
+    "cylinder": 1
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 18248,
+   "ours_types": {
+    "plane": 18248
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 18248,
+    "cylinder": -1,
+    "bspline": -5
+   },
+   "types_off": 18254,
+   "groups": 11,
+   "group_types": {
+    "bspline": 1,
+    "plane": 1
+   },
+   "ours_view": false,
+   "diag_mm": 49.74161337676654,
+   "tier": "faceted",
+   "paint_secs": 28.2,
+   "knit_secs": 122.3,
+   "repaired": true,
+   "zip_bytes": 30896,
+   "stl_bytes": 912484
+  },
+  {
+   "id": "00008335_005",
+   "corpus": "missed",
+   "title": "ABC 00008335 \u00b7 part 5",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 3106,
+   "faces": 5,
+   "types": {
+    "cone": 2,
+    "cylinder": 1,
+    "plane": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 3050,
+   "ours_types": {
+    "plane": 3050
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 3048,
+    "cylinder": -1,
+    "cone": -2
+   },
+   "types_off": 3051,
+   "groups": 9,
+   "group_types": {
+    "torus": 2,
+    "plane": 6,
+    "cylinder": 1
+   },
+   "ours_view": false,
+   "diag_mm": 800.7808691146412,
+   "tier": "planar",
+   "paint_secs": 2.1,
+   "knit_secs": 9.7,
+   "repaired": true,
+   "zip_bytes": 2772,
+   "stl_bytes": 155384
+  },
+  {
+   "id": "00005849_003",
+   "corpus": "missed",
+   "title": "ABC 00005849 \u00b7 part 3",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 36132,
+   "faces": 4,
+   "types": {
+    "bspline": 1,
+    "cylinder": 1,
+    "plane": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 3,
+   "ours_types": {
+    "bspline": 1,
+    "plane": 2
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "cylinder": -1
+   },
+   "types_off": 1,
+   "groups": 3,
+   "group_types": {
+    "plane": 2,
+    "bspline": 1
+   },
+   "ours_view": true,
+   "diag_mm": 151.59155681237658,
+   "tier": "analytic",
+   "paint_secs": 10.7,
+   "knit_secs": 16.9,
+   "zip_bytes": 124652,
+   "stl_bytes": 1806684
+  },
+  {
+   "id": "00000938_003",
+   "corpus": "missed",
+   "title": "ABC 00000938 \u00b7 part 3",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 2610,
+   "faces": 3,
+   "types": {
+    "cylinder": 1,
+    "plane": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 2578,
+   "ours_types": {
+    "plane": 2578
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 2576,
+    "cylinder": -1
+   },
+   "types_off": 2577,
+   "groups": 3,
+   "group_types": {
+    "plane": 2,
+    "cylinder": 1
+   },
+   "ours_view": false,
+   "diag_mm": 330.19388264836164,
+   "tier": "planar",
+   "paint_secs": 1.9,
+   "knit_secs": 5.2,
+   "repaired": true,
+   "zip_bytes": 2318,
+   "stl_bytes": 130584
+  },
+  {
+   "id": "00002516_006",
+   "corpus": "missed",
+   "title": "ABC 00002516 \u00b7 part 6",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 23726,
+   "faces": 3,
+   "types": {
+    "bspline": 1,
+    "plane": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 23726,
+   "ours_types": {
+    "plane": 23726
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 23724,
+    "bspline": -1
+   },
+   "types_off": 23725,
+   "groups": 142,
+   "group_types": {
+    "bspline": 9,
+    "torus": 21,
+    "plane": 87,
+    "cylinder": 16,
+    "cone": 8,
+    "none": 3
+   },
+   "ours_view": false,
+   "diag_mm": 176.75079172726245,
+   "tier": "faceted",
+   "paint_secs": 51.9,
+   "knit_secs": 135.9,
+   "repaired": true,
+   "zip_bytes": 13591,
+   "stl_bytes": 1186384
+  },
+  {
+   "id": "00005909_009",
+   "corpus": "missed",
+   "title": "ABC 00005909 \u00b7 part 9",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 31264,
+   "faces": 3,
+   "types": {
+    "bspline": 1,
+    "plane": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 4,
+   "ours_types": {
+    "plane": 2,
+    "sphere": 2
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "sphere": 2,
+    "bspline": -1
+   },
+   "types_off": 3,
+   "groups": 4,
+   "group_types": {
+    "sphere": 2,
+    "plane": 2
+   },
+   "ours_view": true,
+   "diag_mm": 351.17020294368155,
+   "tier": "analytic",
+   "paint_secs": 4.4,
+   "knit_secs": 1.3,
+   "zip_bytes": 86615,
+   "stl_bytes": 1563284
+  },
+  {
+   "id": "00006445_000",
+   "corpus": "missed",
+   "title": "ABC 00006445 \u00b7 part 0",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 14864,
+   "faces": 3,
+   "types": {
+    "extrusion": 1,
+    "plane": 2
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 363,
+   "ours_types": {
+    "bspline": 7,
+    "cone": 3,
+    "cylinder": 3,
+    "plane": 348,
+    "revolution": 1,
+    "torus": 1
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 346,
+    "cylinder": 3,
+    "cone": 3,
+    "torus": 1,
+    "bspline": 7,
+    "revolution": 1,
+    "extrusion": -1
+   },
+   "types_off": 362,
+   "groups": 36,
+   "group_types": {
+    "torus": 6,
+    "none": 4,
+    "cone": 8,
+    "plane": 12,
+    "cylinder": 6
+   },
+   "ours_view": false,
+   "diag_mm": 81.50668447748598,
+   "tier": "hybrid",
+   "paint_secs": 14.3,
+   "knit_secs": 16.5,
+   "repaired": true,
+   "zip_bytes": 3215,
+   "stl_bytes": 743284
+  },
+  {
+   "id": "00006566_018",
+   "corpus": "missed",
+   "title": "ABC 00006566 \u00b7 part 18",
+   "credit": "ABC dataset (Onshape public documents); copyright stays with the creator",
+   "link": "https://deep-geometry.github.io/abc-dataset/",
+   "mesher": "Onshape",
+   "triangles": 10790,
+   "faces": 1,
+   "types": {
+    "torus": 1
+   },
+   "reason": "face types differ",
+   "detail": "face types differ",
+   "ours_faces": 10790,
+   "ours_types": {
+    "plane": 10790
+   },
+   "ours_valid": true,
+   "ours_solids": [
+    1,
+    1
+   ],
+   "type_diff": {
+    "plane": 10790,
+    "torus": -1
+   },
+   "types_off": 10791,
+   "groups": 1,
+   "group_types": {
+    "torus": 1
+   },
+   "ours_view": false,
+   "diag_mm": 36.62985663992419,
+   "tier": "faceted",
+   "paint_secs": 1.8,
+   "knit_secs": 9.6,
+   "repaired": true,
+   "zip_bytes": 1906,
+   "stl_bytes": 539584
+  },
   {
    "id": "00005663_000",
    "corpus": "oneshot",
@@ -43,6 +6085,7 @@
    "paint_secs": 89.9,
    "knit_secs": 7,
    "groups": 296,
+   "tier": "analytic",
    "triangles": 47680,
    "faces": 296,
    "types": {
@@ -80,6 +6123,7 @@
    "paint_secs": 30.1,
    "knit_secs": 3.7,
    "groups": 256,
+   "tier": "analytic",
    "triangles": 46278,
    "faces": 256,
    "types": {
@@ -113,6 +6157,7 @@
    "paint_secs": 19.1,
    "knit_secs": 3.2,
    "groups": 198,
+   "tier": "analytic",
    "triangles": 28688,
    "faces": 198,
    "types": {
@@ -148,6 +6193,7 @@
    "paint_secs": 30.7,
    "knit_secs": 2.4,
    "groups": 181,
+   "tier": "analytic",
    "triangles": 39376,
    "faces": 181,
    "types": {
@@ -181,6 +6227,7 @@
    "paint_secs": 15.2,
    "knit_secs": 3,
    "groups": 146,
+   "tier": "analytic",
    "triangles": 29586,
    "faces": 146,
    "types": {
@@ -216,6 +6263,7 @@
    "paint_secs": 14.5,
    "knit_secs": 1.4,
    "groups": 98,
+   "tier": "analytic",
    "triangles": 19872,
    "faces": 98,
    "types": {
@@ -251,6 +6299,7 @@
    "paint_secs": 24.3,
    "knit_secs": 4.3,
    "groups": 93,
+   "tier": "analytic",
    "triangles": 55506,
    "faces": 93,
    "types": {
@@ -286,6 +6335,7 @@
    "paint_secs": 23.2,
    "knit_secs": 9.2,
    "groups": 72,
+   "tier": "analytic",
    "repaired": true,
    "repair_kept": 1,
    "repair_secs": 2.7,
@@ -327,6 +6377,7 @@
    "paint_secs": 12.5,
    "knit_secs": 1.4,
    "groups": 56,
+   "tier": "analytic",
    "triangles": 22228,
    "faces": 56,
    "types": {
@@ -364,6 +6415,7 @@
    "paint_secs": 9.4,
    "knit_secs": 1.5,
    "groups": 54,
+   "tier": "analytic",
    "triangles": 35730,
    "faces": 54,
    "types": {
@@ -399,6 +6451,7 @@
    "paint_secs": 10,
    "knit_secs": 1,
    "groups": 54,
+   "tier": "analytic",
    "triangles": 23198,
    "faces": 53,
    "types": {
@@ -434,6 +6487,7 @@
    "paint_secs": 11.9,
    "knit_secs": 1.7,
    "groups": 46,
+   "tier": "analytic",
    "triangles": 28862,
    "faces": 46,
    "types": {
@@ -469,6 +6523,7 @@
    "paint_secs": 5.8,
    "knit_secs": 0.8,
    "groups": 45,
+   "tier": "analytic",
    "triangles": 12374,
    "faces": 45,
    "types": {
@@ -504,6 +6559,7 @@
    "paint_secs": 7.9,
    "knit_secs": 1.1,
    "groups": 45,
+   "tier": "analytic",
    "triangles": 14694,
    "faces": 45,
    "types": {
@@ -539,6 +6595,7 @@
    "paint_secs": 10.1,
    "knit_secs": 1.2,
    "groups": 45,
+   "tier": "analytic",
    "triangles": 34940,
    "faces": 45,
    "types": {
@@ -572,6 +6629,7 @@
    "paint_secs": 5.4,
    "knit_secs": 0.7,
    "groups": 43,
+   "tier": "analytic",
    "triangles": 16974,
    "faces": 43,
    "types": {
@@ -605,6 +6663,7 @@
    "paint_secs": 7.8,
    "knit_secs": 1.2,
    "groups": 41,
+   "tier": "analytic",
    "triangles": 31382,
    "faces": 41,
    "types": {
@@ -640,6 +6699,7 @@
    "paint_secs": 16.3,
    "knit_secs": 1.8,
    "groups": 40,
+   "tier": "analytic",
    "triangles": 49222,
    "faces": 40,
    "types": {
@@ -675,6 +6735,7 @@
    "paint_secs": 22.6,
    "knit_secs": 2.2,
    "groups": 39,
+   "tier": "analytic",
    "triangles": 54338,
    "faces": 39,
    "types": {
@@ -710,6 +6771,7 @@
    "paint_secs": 8.6,
    "knit_secs": 1.5,
    "groups": 39,
+   "tier": "analytic",
    "triangles": 32030,
    "faces": 39,
    "types": {
@@ -745,6 +6807,7 @@
    "paint_secs": 6.2,
    "knit_secs": 0.9,
    "groups": 39,
+   "tier": "analytic",
    "triangles": 13078,
    "faces": 39,
    "types": {
@@ -780,6 +6843,7 @@
    "paint_secs": 8.3,
    "knit_secs": 1.3,
    "groups": 37,
+   "tier": "analytic",
    "triangles": 33144,
    "faces": 37,
    "types": {
@@ -815,6 +6879,7 @@
    "paint_secs": 7.6,
    "knit_secs": 1,
    "groups": 35,
+   "tier": "analytic",
    "triangles": 33134,
    "faces": 35,
    "types": {
@@ -848,6 +6913,7 @@
    "paint_secs": 8.2,
    "knit_secs": 1.1,
    "groups": 34,
+   "tier": "analytic",
    "triangles": 31300,
    "faces": 34,
    "types": {
@@ -883,6 +6949,7 @@
    "paint_secs": 30.9,
    "knit_secs": 1,
    "groups": 33,
+   "tier": "analytic",
    "triangles": 19582,
    "faces": 33,
    "types": {
@@ -920,6 +6987,7 @@
    "paint_secs": 22.2,
    "knit_secs": 2.8,
    "groups": 32,
+   "tier": "analytic",
    "triangles": 53116,
    "faces": 32,
    "types": {
@@ -955,6 +7023,7 @@
    "paint_secs": 5.3,
    "knit_secs": 0.7,
    "groups": 31,
+   "tier": "analytic",
    "triangles": 10514,
    "faces": 31,
    "types": {
@@ -990,6 +7059,7 @@
    "paint_secs": 15,
    "knit_secs": 1.9,
    "groups": 31,
+   "tier": "analytic",
    "triangles": 36404,
    "faces": 31,
    "types": {
@@ -1028,6 +7098,7 @@
    "paint_secs": 9.8,
    "knit_secs": 1.2,
    "groups": 30,
+   "tier": "analytic",
    "triangles": 39204,
    "faces": 30,
    "types": {
@@ -1063,6 +7134,7 @@
    "paint_secs": 6.3,
    "knit_secs": 0.7,
    "groups": 30,
+   "tier": "analytic",
    "triangles": 23274,
    "faces": 30,
    "types": {
@@ -1098,6 +7170,7 @@
    "paint_secs": 9.5,
    "knit_secs": 1.6,
    "groups": 30,
+   "tier": "analytic",
    "triangles": 39066,
    "faces": 30,
    "types": {
@@ -1133,6 +7206,7 @@
    "paint_secs": 18.2,
    "knit_secs": 2.4,
    "groups": 29,
+   "tier": "analytic",
    "triangles": 50160,
    "faces": 29,
    "types": {
@@ -1170,6 +7244,7 @@
    "paint_secs": 3.4,
    "knit_secs": 0.5,
    "groups": 29,
+   "tier": "analytic",
    "triangles": 10470,
    "faces": 29,
    "types": {
@@ -1203,6 +7278,7 @@
    "paint_secs": 15.5,
    "knit_secs": 1.2,
    "groups": 29,
+   "tier": "analytic",
    "triangles": 32730,
    "faces": 29,
    "types": {
@@ -1240,6 +7316,7 @@
    "paint_secs": 5.2,
    "knit_secs": 0.5,
    "groups": 28,
+   "tier": "analytic",
    "triangles": 6488,
    "faces": 28,
    "types": {
@@ -1273,6 +7350,7 @@
    "paint_secs": 12.5,
    "knit_secs": 1.3,
    "groups": 28,
+   "tier": "analytic",
    "triangles": 36890,
    "faces": 28,
    "types": {
@@ -1310,6 +7388,7 @@
    "paint_secs": 9.9,
    "knit_secs": 1.3,
    "groups": 28,
+   "tier": "analytic",
    "triangles": 30280,
    "faces": 28,
    "types": {
@@ -1345,6 +7424,7 @@
    "paint_secs": 3.7,
    "knit_secs": 0.5,
    "groups": 27,
+   "tier": "analytic",
    "triangles": 13096,
    "faces": 27,
    "types": {
@@ -1378,6 +7458,7 @@
    "paint_secs": 10.3,
    "knit_secs": 1.2,
    "groups": 27,
+   "tier": "analytic",
    "triangles": 36808,
    "faces": 27,
    "types": {
@@ -1413,6 +7494,7 @@
    "paint_secs": 4.1,
    "knit_secs": 0.5,
    "groups": 26,
+   "tier": "analytic",
    "triangles": 23312,
    "faces": 26,
    "types": {
@@ -1446,6 +7528,7 @@
    "paint_secs": 10.2,
    "knit_secs": 1.2,
    "groups": 26,
+   "tier": "analytic",
    "triangles": 31350,
    "faces": 26,
    "types": {
@@ -1481,6 +7564,7 @@
    "paint_secs": 7.8,
    "knit_secs": 1,
    "groups": 26,
+   "tier": "analytic",
    "triangles": 29998,
    "faces": 26,
    "types": {
@@ -1514,6 +7598,7 @@
    "paint_secs": 9.3,
    "knit_secs": 1,
    "groups": 25,
+   "tier": "analytic",
    "triangles": 24518,
    "faces": 25,
    "types": {
@@ -1551,6 +7636,7 @@
    "paint_secs": 12.7,
    "knit_secs": 1.7,
    "groups": 24,
+   "tier": "analytic",
    "triangles": 48104,
    "faces": 24,
    "types": {
@@ -1586,6 +7672,7 @@
    "paint_secs": 6.2,
    "knit_secs": 1.1,
    "groups": 23,
+   "tier": "analytic",
    "triangles": 39278,
    "faces": 23,
    "types": {
@@ -1621,6 +7708,7 @@
    "paint_secs": 8.5,
    "knit_secs": 0.9,
    "groups": 22,
+   "tier": "analytic",
    "triangles": 24266,
    "faces": 22,
    "types": {
@@ -1656,6 +7744,7 @@
    "paint_secs": 4.3,
    "knit_secs": 0.8,
    "groups": 22,
+   "tier": "analytic",
    "triangles": 26064,
    "faces": 22,
    "types": {
@@ -1691,6 +7780,7 @@
    "paint_secs": 9.5,
    "knit_secs": 1.4,
    "groups": 22,
+   "tier": "analytic",
    "triangles": 44736,
    "faces": 22,
    "types": {
@@ -1726,6 +7816,7 @@
    "paint_secs": 6.6,
    "knit_secs": 1.2,
    "groups": 22,
+   "tier": "analytic",
    "triangles": 37174,
    "faces": 22,
    "types": {
@@ -1761,6 +7852,7 @@
    "paint_secs": 5.6,
    "knit_secs": 1.6,
    "groups": 21,
+   "tier": "analytic",
    "triangles": 30474,
    "faces": 21,
    "types": {
@@ -1796,6 +7888,7 @@
    "paint_secs": 13.7,
    "knit_secs": 0.9,
    "groups": 21,
+   "tier": "analytic",
    "triangles": 33944,
    "faces": 21,
    "types": {
@@ -1831,6 +7924,7 @@
    "paint_secs": 2.5,
    "knit_secs": 0.5,
    "groups": 20,
+   "tier": "analytic",
    "triangles": 8456,
    "faces": 20,
    "types": {
@@ -1866,6 +7960,7 @@
    "paint_secs": 11.8,
    "knit_secs": 1.9,
    "groups": 20,
+   "tier": "analytic",
    "triangles": 29152,
    "faces": 20,
    "types": {
@@ -1901,6 +7996,7 @@
    "paint_secs": 88.7,
    "knit_secs": 1.2,
    "groups": 20,
+   "tier": "analytic",
    "triangles": 34380,
    "faces": 20,
    "types": {
@@ -1936,6 +8032,7 @@
    "paint_secs": 18.8,
    "knit_secs": 1.3,
    "groups": 20,
+   "tier": "analytic",
    "triangles": 45348,
    "faces": 20,
    "types": {
@@ -1974,6 +8071,7 @@
    "paint_secs": 17.9,
    "knit_secs": 2.3,
    "groups": 20,
+   "tier": "analytic",
    "triangles": 48448,
    "faces": 20,
    "types": {
@@ -2009,6 +8107,7 @@
    "paint_secs": 5.9,
    "knit_secs": 0.9,
    "groups": 19,
+   "tier": "analytic",
    "triangles": 34518,
    "faces": 19,
    "types": {
@@ -2044,6 +8143,7 @@
    "paint_secs": 8.1,
    "knit_secs": 1,
    "groups": 19,
+   "tier": "analytic",
    "triangles": 26386,
    "faces": 19,
    "types": {
@@ -2079,6 +8179,7 @@
    "paint_secs": 5.8,
    "knit_secs": 0.4,
    "groups": 18,
+   "tier": "analytic",
    "triangles": 7840,
    "faces": 18,
    "types": {
@@ -2114,6 +8215,7 @@
    "paint_secs": 4.7,
    "knit_secs": 0.9,
    "groups": 18,
+   "tier": "analytic",
    "triangles": 27414,
    "faces": 18,
    "types": {
@@ -2149,6 +8251,7 @@
    "paint_secs": 4.5,
    "knit_secs": 0.7,
    "groups": 18,
+   "tier": "analytic",
    "triangles": 19134,
    "faces": 18,
    "types": {
@@ -2184,6 +8287,7 @@
    "paint_secs": 17.6,
    "knit_secs": 2.1,
    "groups": 18,
+   "tier": "analytic",
    "triangles": 37450,
    "faces": 18,
    "types": {
@@ -2219,6 +8323,7 @@
    "paint_secs": 4.6,
    "knit_secs": 1,
    "groups": 18,
+   "tier": "analytic",
    "triangles": 25236,
    "faces": 18,
    "types": {
@@ -2254,6 +8359,7 @@
    "paint_secs": 12.6,
    "knit_secs": 2.8,
    "groups": 18,
+   "tier": "analytic",
    "triangles": 58082,
    "faces": 18,
    "types": {
@@ -2289,6 +8395,7 @@
    "paint_secs": 6.1,
    "knit_secs": 1.3,
    "groups": 17,
+   "tier": "analytic",
    "triangles": 29656,
    "faces": 17,
    "types": {
@@ -2324,6 +8431,7 @@
    "paint_secs": 11.7,
    "knit_secs": 2,
    "groups": 17,
+   "tier": "analytic",
    "triangles": 54792,
    "faces": 17,
    "types": {
@@ -2359,6 +8467,7 @@
    "paint_secs": 6.8,
    "knit_secs": 1,
    "groups": 17,
+   "tier": "analytic",
    "triangles": 41132,
    "faces": 17,
    "types": {
@@ -2394,6 +8503,7 @@
    "paint_secs": 9.4,
    "knit_secs": 1.1,
    "groups": 17,
+   "tier": "analytic",
    "triangles": 22174,
    "faces": 16,
    "types": {
@@ -2429,6 +8539,7 @@
    "paint_secs": 4,
    "knit_secs": 0.4,
    "groups": 16,
+   "tier": "analytic",
    "triangles": 13198,
    "faces": 16,
    "types": {
@@ -2462,6 +8573,7 @@
    "paint_secs": 8,
    "knit_secs": 0.9,
    "groups": 16,
+   "tier": "analytic",
    "triangles": 30692,
    "faces": 16,
    "types": {
@@ -2497,6 +8609,7 @@
    "paint_secs": 12.9,
    "knit_secs": 1.2,
    "groups": 16,
+   "tier": "analytic",
    "triangles": 30648,
    "faces": 16,
    "types": {
@@ -2534,6 +8647,7 @@
    "paint_secs": 6.8,
    "knit_secs": 1.1,
    "groups": 15,
+   "tier": "analytic",
    "triangles": 32802,
    "faces": 15,
    "types": {
@@ -2569,6 +8683,7 @@
    "paint_secs": 8.6,
    "knit_secs": 1.7,
    "groups": 15,
+   "tier": "analytic",
    "triangles": 29944,
    "faces": 15,
    "types": {
@@ -2604,6 +8719,7 @@
    "paint_secs": 17.3,
    "knit_secs": 1.1,
    "groups": 15,
+   "tier": "analytic",
    "triangles": 34332,
    "faces": 15,
    "types": {
@@ -2641,6 +8757,7 @@
    "paint_secs": 13.2,
    "knit_secs": 1,
    "groups": 15,
+   "tier": "analytic",
    "triangles": 30052,
    "faces": 15,
    "types": {
@@ -2676,6 +8793,7 @@
    "paint_secs": 7.9,
    "knit_secs": 1,
    "groups": 15,
+   "tier": "analytic",
    "triangles": 42242,
    "faces": 15,
    "types": {
@@ -2714,6 +8832,7 @@
    "paint_secs": 11.6,
    "knit_secs": 1.8,
    "groups": 14,
+   "tier": "analytic",
    "triangles": 50278,
    "faces": 14,
    "types": {
@@ -2749,6 +8868,7 @@
    "paint_secs": 78.4,
    "knit_secs": 2,
    "groups": 14,
+   "tier": "analytic",
    "triangles": 49300,
    "faces": 14,
    "types": {
@@ -2786,6 +8906,7 @@
    "paint_secs": 4.1,
    "knit_secs": 0.6,
    "groups": 14,
+   "tier": "analytic",
    "triangles": 20432,
    "faces": 14,
    "types": {
@@ -2821,6 +8942,7 @@
    "paint_secs": 2.4,
    "knit_secs": 0.4,
    "groups": 14,
+   "tier": "analytic",
    "triangles": 13140,
    "faces": 14,
    "types": {
@@ -2854,6 +8976,7 @@
    "paint_secs": 4.7,
    "knit_secs": 0.9,
    "groups": 14,
+   "tier": "analytic",
    "triangles": 32136,
    "faces": 14,
    "types": {
@@ -2889,6 +9012,7 @@
    "paint_secs": 4.9,
    "knit_secs": 0.8,
    "groups": 14,
+   "tier": "analytic",
    "triangles": 25864,
    "faces": 14,
    "types": {
@@ -2924,6 +9048,7 @@
    "paint_secs": 9.4,
    "knit_secs": 1.9,
    "groups": 12,
+   "tier": "analytic",
    "triangles": 55730,
    "faces": 12,
    "types": {
@@ -2957,6 +9082,7 @@
    "paint_secs": 63,
    "knit_secs": 0.9,
    "groups": 12,
+   "tier": "analytic",
    "triangles": 22064,
    "faces": 12,
    "types": {
@@ -2994,6 +9120,7 @@
    "paint_secs": 14.9,
    "knit_secs": 1.1,
    "groups": 12,
+   "tier": "analytic",
    "triangles": 45650,
    "faces": 12,
    "types": {
@@ -3029,6 +9156,7 @@
    "paint_secs": 10.2,
    "knit_secs": 0.9,
    "groups": 11,
+   "tier": "analytic",
    "triangles": 30238,
    "faces": 11,
    "types": {
@@ -3064,6 +9192,7 @@
    "paint_secs": 11.4,
    "knit_secs": 1,
    "groups": 11,
+   "tier": "analytic",
    "triangles": 39954,
    "faces": 11,
    "types": {
@@ -3099,6 +9228,7 @@
    "paint_secs": 6.7,
    "knit_secs": 1.1,
    "groups": 11,
+   "tier": "analytic",
    "triangles": 38364,
    "faces": 11,
    "types": {
@@ -3134,6 +9264,7 @@
    "paint_secs": 5.4,
    "knit_secs": 0.9,
    "groups": 11,
+   "tier": "analytic",
    "triangles": 39298,
    "faces": 11,
    "types": {
@@ -3169,6 +9300,7 @@
    "paint_secs": 8.6,
    "knit_secs": 2,
    "groups": 11,
+   "tier": "analytic",
    "triangles": 52006,
    "faces": 11,
    "types": {
@@ -3204,6 +9336,7 @@
    "paint_secs": 5.2,
    "knit_secs": 1.4,
    "groups": 11,
+   "tier": "analytic",
    "triangles": 30044,
    "faces": 11,
    "types": {
@@ -3239,6 +9372,7 @@
    "paint_secs": 12.4,
    "knit_secs": 2.3,
    "groups": 11,
+   "tier": "analytic",
    "triangles": 52328,
    "faces": 11,
    "types": {
@@ -3274,6 +9408,7 @@
    "paint_secs": 95.6,
    "knit_secs": 1.4,
    "groups": 10,
+   "tier": "analytic",
    "triangles": 36640,
    "faces": 10,
    "types": {
@@ -3311,6 +9446,7 @@
    "paint_secs": 11,
    "knit_secs": 1.6,
    "groups": 10,
+   "tier": "analytic",
    "triangles": 55760,
    "faces": 10,
    "types": {
@@ -3344,6 +9480,7 @@
    "paint_secs": 2.6,
    "knit_secs": 0.3,
    "groups": 10,
+   "tier": "analytic",
    "triangles": 7500,
    "faces": 10,
    "types": {
@@ -3377,6 +9514,7 @@
    "paint_secs": 3.4,
    "knit_secs": 0.4,
    "groups": 10,
+   "tier": "analytic",
    "triangles": 10292,
    "faces": 10,
    "types": {
@@ -3412,6 +9550,7 @@
    "paint_secs": 4,
    "knit_secs": 0.6,
    "groups": 10,
+   "tier": "analytic",
    "triangles": 24392,
    "faces": 10,
    "types": {
@@ -3447,6 +9586,7 @@
    "paint_secs": 8.3,
    "knit_secs": 1.1,
    "groups": 10,
+   "tier": "analytic",
    "triangles": 29726,
    "faces": 10,
    "types": {
@@ -3482,6 +9622,7 @@
    "paint_secs": 7.5,
    "knit_secs": 1.5,
    "groups": 10,
+   "tier": "analytic",
    "triangles": 29972,
    "faces": 10,
    "types": {
@@ -3517,6 +9658,7 @@
    "paint_secs": 39.1,
    "knit_secs": 0.9,
    "groups": 10,
+   "tier": "analytic",
    "triangles": 34648,
    "faces": 10,
    "types": {
@@ -3554,6 +9696,7 @@
    "paint_secs": 4.5,
    "knit_secs": 1,
    "groups": 10,
+   "tier": "analytic",
    "triangles": 33470,
    "faces": 10,
    "types": {
@@ -3589,6 +9732,7 @@
    "paint_secs": 7,
    "knit_secs": 0.9,
    "groups": 10,
+   "tier": "analytic",
    "triangles": 42326,
    "faces": 10,
    "types": {
@@ -3624,6 +9768,7 @@
    "paint_secs": 3.8,
    "knit_secs": 0.4,
    "groups": 10,
+   "tier": "analytic",
    "triangles": 9678,
    "faces": 10,
    "types": {
@@ -3659,6 +9804,7 @@
    "paint_secs": 6.9,
    "knit_secs": 1.2,
    "groups": 10,
+   "tier": "analytic",
    "triangles": 28102,
    "faces": 10,
    "types": {
@@ -3692,6 +9838,7 @@
    "paint_secs": 1.6,
    "knit_secs": 0.3,
    "groups": 9,
+   "tier": "analytic",
    "triangles": 3464,
    "faces": 9,
    "types": {
@@ -3727,6 +9874,7 @@
    "paint_secs": 2.7,
    "knit_secs": 0.2,
    "groups": 9,
+   "tier": "analytic",
    "triangles": 7772,
    "faces": 9,
    "types": {
@@ -3760,6 +9908,7 @@
    "paint_secs": 3,
    "knit_secs": 0.6,
    "groups": 9,
+   "tier": "analytic",
    "triangles": 21760,
    "faces": 9,
    "types": {
@@ -3795,6 +9944,7 @@
    "paint_secs": 7,
    "knit_secs": 1.1,
    "groups": 9,
+   "tier": "analytic",
    "triangles": 39402,
    "faces": 9,
    "types": {
@@ -3830,6 +9980,7 @@
    "paint_secs": 2.4,
    "knit_secs": 0.5,
    "groups": 8,
+   "tier": "analytic",
    "triangles": 17184,
    "faces": 8,
    "types": {
@@ -3865,6 +10016,7 @@
    "paint_secs": 4.7,
    "knit_secs": 0.7,
    "groups": 8,
+   "tier": "analytic",
    "triangles": 39798,
    "faces": 8,
    "types": {
@@ -3898,6 +10050,7 @@
    "paint_secs": 1.8,
    "knit_secs": 0.3,
    "groups": 8,
+   "tier": "analytic",
    "triangles": 9642,
    "faces": 8,
    "types": {
@@ -3931,6 +10084,7 @@
    "paint_secs": 6.7,
    "knit_secs": 0.9,
    "groups": 8,
+   "tier": "analytic",
    "triangles": 26476,
    "faces": 8,
    "types": {
@@ -3966,6 +10120,7 @@
    "paint_secs": 23.7,
    "knit_secs": 1.1,
    "groups": 8,
+   "tier": "analytic",
    "triangles": 29944,
    "faces": 8,
    "types": {
@@ -4003,6 +10158,7 @@
    "paint_secs": 9.3,
    "knit_secs": 0.8,
    "groups": 8,
+   "tier": "analytic",
    "triangles": 27802,
    "faces": 8,
    "types": {
@@ -4038,6 +10194,7 @@
    "paint_secs": 7.9,
    "knit_secs": 1.2,
    "groups": 8,
+   "tier": "analytic",
    "triangles": 44444,
    "faces": 8,
    "types": {
@@ -4073,6 +10230,7 @@
    "paint_secs": 4.5,
    "knit_secs": 0.9,
    "groups": 8,
+   "tier": "analytic",
    "triangles": 35952,
    "faces": 8,
    "types": {
@@ -4108,6 +10266,7 @@
    "paint_secs": 4,
    "knit_secs": 0.7,
    "groups": 7,
+   "tier": "analytic",
    "triangles": 26290,
    "faces": 7,
    "types": {
@@ -4143,6 +10302,7 @@
    "paint_secs": 4.4,
    "knit_secs": 0.5,
    "groups": 7,
+   "tier": "analytic",
    "triangles": 17194,
    "faces": 7,
    "types": {
@@ -4178,6 +10338,7 @@
    "paint_secs": 8.5,
    "knit_secs": 1.2,
    "groups": 7,
+   "tier": "analytic",
    "triangles": 38762,
    "faces": 7,
    "types": {
@@ -4213,6 +10374,7 @@
    "paint_secs": 1.9,
    "knit_secs": 0.3,
    "groups": 7,
+   "tier": "analytic",
    "triangles": 4134,
    "faces": 7,
    "types": {
@@ -4248,6 +10410,7 @@
    "paint_secs": 4,
    "knit_secs": 0.8,
    "groups": 7,
+   "tier": "analytic",
    "triangles": 33488,
    "faces": 7,
    "types": {
@@ -4283,6 +10446,7 @@
    "paint_secs": 36.1,
    "knit_secs": 1.4,
    "groups": 7,
+   "tier": "analytic",
    "triangles": 29724,
    "faces": 7,
    "types": {
@@ -4320,6 +10484,7 @@
    "paint_secs": 3.8,
    "knit_secs": 0.7,
    "groups": 7,
+   "tier": "analytic",
    "triangles": 26744,
    "faces": 7,
    "types": {
@@ -4353,6 +10518,7 @@
    "paint_secs": 8,
    "knit_secs": 0.6,
    "groups": 7,
+   "tier": "analytic",
    "triangles": 20790,
    "faces": 7,
    "types": {
@@ -4388,6 +10554,7 @@
    "paint_secs": 2.5,
    "knit_secs": 0.2,
    "groups": 7,
+   "tier": "analytic",
    "triangles": 2928,
    "faces": 7,
    "types": {
@@ -4421,6 +10588,7 @@
    "paint_secs": 19.3,
    "knit_secs": 1.3,
    "groups": 7,
+   "tier": "analytic",
    "triangles": 46222,
    "faces": 7,
    "types": {
@@ -4458,6 +10626,7 @@
    "paint_secs": 7.5,
    "knit_secs": 1.8,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 53242,
    "faces": 6,
    "types": {
@@ -4491,6 +10660,7 @@
    "paint_secs": 7.5,
    "knit_secs": 1.9,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 53336,
    "faces": 6,
    "types": {
@@ -4524,6 +10694,7 @@
    "paint_secs": 4,
    "knit_secs": 0.9,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 42000,
    "faces": 6,
    "types": {
@@ -4557,6 +10728,7 @@
    "paint_secs": 13.6,
    "knit_secs": 1.2,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 35682,
    "faces": 6,
    "types": {
@@ -4592,6 +10764,7 @@
    "paint_secs": 13.6,
    "knit_secs": 0.8,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 41152,
    "faces": 6,
    "types": {
@@ -4627,6 +10800,7 @@
    "paint_secs": 4,
    "knit_secs": 0.9,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 39728,
    "faces": 6,
    "types": {
@@ -4660,6 +10834,7 @@
    "paint_secs": 1.6,
    "knit_secs": 0.2,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 5366,
    "faces": 6,
    "types": {
@@ -4693,6 +10868,7 @@
    "paint_secs": 2.4,
    "knit_secs": 0.4,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 16290,
    "faces": 6,
    "types": {
@@ -4726,6 +10902,7 @@
    "paint_secs": 1.8,
    "knit_secs": 0.2,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 8026,
    "faces": 6,
    "types": {
@@ -4759,6 +10936,7 @@
    "paint_secs": 4.1,
    "knit_secs": 0.8,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 36910,
    "faces": 6,
    "types": {
@@ -4792,6 +10970,7 @@
    "paint_secs": 5.1,
    "knit_secs": 0.6,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 26756,
    "faces": 6,
    "types": {
@@ -4825,6 +11004,7 @@
    "paint_secs": 21.5,
    "knit_secs": 2,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 52574,
    "faces": 6,
    "types": {
@@ -4860,6 +11040,7 @@
    "paint_secs": 1.5,
    "knit_secs": 0.2,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 3682,
    "faces": 6,
    "types": {
@@ -4893,6 +11074,7 @@
    "paint_secs": 5.9,
    "knit_secs": 1.1,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 28130,
    "faces": 6,
    "types": {
@@ -4926,6 +11108,7 @@
    "paint_secs": 2.6,
    "knit_secs": 0.7,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 24832,
    "faces": 6,
    "types": {
@@ -4959,6 +11142,7 @@
    "paint_secs": 2.4,
    "knit_secs": 0.5,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 22508,
    "faces": 6,
    "types": {
@@ -4992,6 +11176,7 @@
    "paint_secs": 2.1,
    "knit_secs": 0.2,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 2578,
    "faces": 6,
    "types": {
@@ -5025,6 +11210,7 @@
    "paint_secs": 1.8,
    "knit_secs": 0.1,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 2420,
    "faces": 6,
    "types": {
@@ -5058,6 +11244,7 @@
    "paint_secs": 3.4,
    "knit_secs": 0.5,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 24016,
    "faces": 6,
    "types": {
@@ -5091,6 +11278,7 @@
    "paint_secs": 34.9,
    "knit_secs": 2.1,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 53606,
    "faces": 6,
    "types": {
@@ -5128,6 +11316,7 @@
    "paint_secs": 1.7,
    "knit_secs": 0.2,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 3690,
    "faces": 6,
    "types": {
@@ -5161,6 +11350,7 @@
    "paint_secs": 5.6,
    "knit_secs": 1.3,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 27902,
    "faces": 6,
    "types": {
@@ -5194,6 +11384,7 @@
    "paint_secs": 3.7,
    "knit_secs": 0.7,
    "groups": 6,
+   "tier": "analytic",
    "triangles": 27180,
    "faces": 6,
    "types": {
@@ -5227,6 +11418,7 @@
    "paint_secs": 10.2,
    "knit_secs": 1,
    "groups": 5,
+   "tier": "analytic",
    "triangles": 31980,
    "faces": 5,
    "types": {
@@ -5265,6 +11457,7 @@
    "paint_secs": 9.1,
    "knit_secs": 0.9,
    "groups": 5,
+   "tier": "analytic",
    "triangles": 31802,
    "faces": 5,
    "types": {
@@ -5300,6 +11493,7 @@
    "paint_secs": 14.5,
    "knit_secs": 1,
    "groups": 5,
+   "tier": "analytic",
    "triangles": 38582,
    "faces": 5,
    "types": {
@@ -5335,6 +11529,7 @@
    "paint_secs": 12.8,
    "knit_secs": 1.6,
    "groups": 5,
+   "tier": "analytic",
    "triangles": 42238,
    "faces": 5,
    "types": {
@@ -5370,6 +11565,7 @@
    "paint_secs": 7,
    "knit_secs": 0.5,
    "groups": 5,
+   "tier": "analytic",
    "triangles": 16670,
    "faces": 5,
    "types": {
@@ -5407,6 +11603,7 @@
    "paint_secs": 10.9,
    "knit_secs": 1,
    "groups": 5,
+   "tier": "analytic",
    "triangles": 38412,
    "faces": 5,
    "types": {
@@ -5442,6 +11639,7 @@
    "paint_secs": 4.9,
    "knit_secs": 0.5,
    "groups": 4,
+   "tier": "analytic",
    "triangles": 22078,
    "faces": 4,
    "types": {
@@ -5477,6 +11675,7 @@
    "paint_secs": 7,
    "knit_secs": 0.6,
    "groups": 4,
+   "tier": "analytic",
    "triangles": 26270,
    "faces": 4,
    "types": {
@@ -5512,6 +11711,7 @@
    "paint_secs": 4.1,
    "knit_secs": 0.3,
    "groups": 4,
+   "tier": "analytic",
    "triangles": 9586,
    "faces": 4,
    "types": {
@@ -5547,6 +11747,7 @@
    "paint_secs": 30.6,
    "knit_secs": 2.8,
    "groups": 4,
+   "tier": "analytic",
    "triangles": 56498,
    "faces": 4,
    "types": {
@@ -5582,6 +11783,7 @@
    "paint_secs": 4.8,
    "knit_secs": 0.8,
    "groups": 4,
+   "tier": "analytic",
    "triangles": 26526,
    "faces": 4,
    "types": {
@@ -5617,6 +11819,7 @@
    "paint_secs": 7.4,
    "knit_secs": 0.5,
    "groups": 4,
+   "tier": "analytic",
    "triangles": 20402,
    "faces": 4,
    "types": {
@@ -5652,6 +11855,7 @@
    "paint_secs": 3.8,
    "knit_secs": 0.4,
    "groups": 4,
+   "tier": "analytic",
    "triangles": 18150,
    "faces": 4,
    "types": {
@@ -5687,6 +11891,7 @@
    "paint_secs": 2.8,
    "knit_secs": 0.3,
    "groups": 4,
+   "tier": "analytic",
    "triangles": 4548,
    "faces": 4,
    "types": {
@@ -5722,6 +11927,7 @@
    "paint_secs": 4.3,
    "knit_secs": 0.6,
    "groups": 4,
+   "tier": "analytic",
    "triangles": 21354,
    "faces": 4,
    "types": {
@@ -5757,6 +11963,7 @@
    "paint_secs": 9.7,
    "knit_secs": 0.7,
    "groups": 4,
+   "tier": "analytic",
    "triangles": 26410,
    "faces": 4,
    "types": {
@@ -5792,6 +11999,7 @@
    "paint_secs": 4.4,
    "knit_secs": 0.3,
    "groups": 4,
+   "tier": "analytic",
    "triangles": 8436,
    "faces": 4,
    "types": {
@@ -5827,6 +12035,7 @@
    "paint_secs": 16.8,
    "knit_secs": 1.4,
    "groups": 3,
+   "tier": "analytic",
    "triangles": 46796,
    "faces": 3,
    "types": {
@@ -5862,6 +12071,7 @@
    "paint_secs": 8.7,
    "knit_secs": 1.1,
    "groups": 3,
+   "tier": "analytic",
    "triangles": 34702,
    "faces": 3,
    "types": {
@@ -5897,6 +12107,7 @@
    "paint_secs": 8.6,
    "knit_secs": 0.7,
    "groups": 3,
+   "tier": "analytic",
    "triangles": 26478,
    "faces": 3,
    "types": {
@@ -5932,6 +12143,7 @@
    "paint_secs": 11,
    "knit_secs": 0.9,
    "groups": 3,
+   "tier": "analytic",
    "triangles": 33018,
    "faces": 3,
    "types": {
@@ -5967,6 +12179,7 @@
    "paint_secs": 7.6,
    "knit_secs": 0.6,
    "groups": 3,
+   "tier": "analytic",
    "triangles": 23412,
    "faces": 3,
    "types": {
@@ -6002,6 +12215,7 @@
    "paint_secs": 4.4,
    "knit_secs": 0.3,
    "groups": 3,
+   "tier": "analytic",
    "triangles": 10058,
    "faces": 3,
    "types": {
@@ -6455,5 +12669,11 @@
    "volume_mm3": 5161.433060194876,
    "zip_bytes": 920753
   }
- ]
+ ],
+ "corpus": {
+  "name": "onshape300-v1",
+  "parts": 300,
+  "bytes": 178431525,
+  "url": "https://github.com/h0witzer/Untessellator-Gallery/releases/download/onshape300-v1/untessellator-onshape300-v1.zip"
+ }
 }

@@ -1,0 +1,301 @@
+id,result,reason,faces,types,export_faces,export_types,max_dev_mm,export_tier,paint_secs,export_secs,repaired
+00000022_002,match,,6,plane:6,6,plane:6,1.73e-15,analytic,7.5,1.8,
+00000034_014,miss,face types differ,42,cone:1 cylinder:2 plane:39,44,cone:1 cylinder:2 plane:40 torus:1,,analytic,12.5,5.2,
+00000079_020,match,,19,cylinder:4 plane:15,19,cylinder:4 plane:15,8.17e-07,analytic,5.9,0.9,
+00000088_000,miss,not the same solids,61,cylinder:25 plane:32 torus:4,76,cylinder:20 plane:44 sphere:5 torus:7,,analytic,13.1,16.3,yes
+00000132_000,match,,4,cylinder:2 plane:2,4,cylinder:2 plane:2,1.61e-08,analytic,4.9,0.5,
+00000157_000,miss,not the same solids,21,cone:2 cylinder:3 plane:16,26,cone:2 cylinder:3 plane:20 torus:1,,analytic,14.8,4,
+00000181_011,miss,face types differ,60,bspline:30 plane:30,56,cylinder:26 plane:30,,analytic,48.5,3.2,
+00000199_002,miss,face types differ,82,bspline:67 cylinder:9 plane:6,162,bspline:23 cone:20 cylinder:32 plane:71 revolution:13 torus:3,,hybrid,25.1,44.9,yes
+00000257_002,match,,4,cylinder:2 plane:2,4,cylinder:2 plane:2,3.01e-08,analytic,7,0.6,
+00000270_015,miss,face types differ,40,cone:16 cylinder:8 plane:16,40,cone:11 cylinder:9 plane:16 revolution:4,,analytic,58.2,15,yes
+00000290_003,miss,face types differ,6,bspline:2 cylinder:2 plane:2,8,cone:1 cylinder:2 plane:3 revolution:1 sphere:1,,analytic,4.5,0.8,
+00000378_011,miss,face types differ,86,cylinder:43 plane:43,86,cone:40 cylinder:3 plane:43,,analytic,36.5,2.5,
+00000392_001,match,,3,cylinder:1 plane:2,3,cylinder:1 plane:2,3.84e-07,analytic,16.8,1.4,
+00000393_000,match,,181,plane:181,181,plane:181,0.000277,analytic,30.7,2.4,
+00000423_001,match,,15,cylinder:5 plane:10,15,cylinder:5 plane:10,4.45e-07,analytic,6.8,1.1,
+00000424_002,miss,face types differ,32,cylinder:11 plane:20 torus:1,32,cone:1 cylinder:10 plane:20 torus:1,,analytic,7.3,1.2,
+00000511_000,match,,6,plane:6,6,plane:6,1e-06,analytic,7.5,1.9,
+00000566_000,match,,17,cylinder:11 plane:6,17,cylinder:11 plane:6,7.66e-06,analytic,6.1,1.3,
+00000615_001,match,,22,cylinder:11 plane:11,22,cylinder:11 plane:11,3.81e-07,analytic,8.5,0.9,
+00000620_006,miss,no export,58,cylinder:28 plane:30,,,,,,,
+00000694_000,match,,6,plane:6,6,plane:6,4.34e-16,analytic,4,0.9,
+00000715_004,match,,18,cylinder:4 plane:14,18,cylinder:4 plane:14,3.18e-05,analytic,5.8,0.4,
+00000725_001,match,,3,cylinder:1 plane:2,3,cylinder:1 plane:2,3.87e-07,analytic,8.7,1.1,
+00000825_001,match,,6,cylinder:2 plane:4,6,cylinder:2 plane:4,4.75e-07,analytic,13.6,1.2,
+00000829_000,miss,a face is more than the tolerance off,26,cylinder:8 plane:18,26,cylinder:8 plane:18,1.15,analytic,13.1,1.4,
+00000842_002,match,,8,cylinder:3 plane:5,8,cylinder:3 plane:5,3.36e-06,analytic,2.4,0.5,
+00000843_003,match,,7,cylinder:1 plane:6,7,cylinder:1 plane:6,1.54e-06,analytic,4,0.7,
+00000848_008,miss,face types differ,20,cylinder:5 plane:15,35,plane:31 torus:4,,hybrid,4.2,3.7,yes
+00000880_020,match,,37,cylinder:10 plane:27,37,cylinder:10 plane:27,4.89e-06,analytic,8.3,1.3,
+00000890_001,miss,face types differ,38,cylinder:26 plane:12,38,cylinder:22 plane:12 revolution:4,,analytic,6.6,1.1,
+00000894_003,match,,20,cylinder:2 plane:18,20,cylinder:2 plane:18,3.41e-06,analytic,2.5,0.5,
+00000909_002,miss,not the same solids,17,plane:17,17188,plane:17188,,none,7.1,23.7,yes
+00000929_000,match,,12,plane:12,12,plane:12,4.77e-08,analytic,9.4,1.9,
+00000938_003,miss,face types differ,3,cylinder:1 plane:2,2578,plane:2578,,planar,1.9,5.2,yes
+00000954_000,match,,16,cylinder:2 plane:14,16,cylinder:2 plane:14,0.000434,analytic,9.4,1.1,
+00000994_001,match,,9,cylinder:3 plane:6,9,cylinder:3 plane:6,1.1e-06,analytic,1.6,0.3,
+00001002_004,miss,face types differ,34,cylinder:22 plane:12,9190,bspline:3 cone:5 cylinder:62 plane:9109 torus:11,,hybrid,35.9,124.5,yes
+00001036_001,miss,face types differ,150,bspline:8 cylinder:72 plane:38 torus:32,11696,plane:11696,,faceted,31.2,124.7,yes
+00001127_000,miss,a face is more than the tolerance off,66,cylinder:24 plane:42,66,cylinder:24 plane:42,0.699,analytic,33.4,3.6,
+00001129_001,miss,face types differ,95,cylinder:42 plane:46 torus:7,104,cone:1 cylinder:47 plane:48 torus:8,,analytic,33.7,12.1,
+00001161_002,miss,face types differ,31,cylinder:7 plane:24,31,cylinder:6 plane:24 torus:1,,analytic,6.2,1.1,
+00001168_001,miss,face types differ,9,cylinder:3 plane:4 torus:2,8,cylinder:3 plane:3 torus:2,,analytic,27.5,2.4,
+00001170_001,match,,9,plane:9,9,plane:9,7.44e-06,analytic,2.7,0.2,
+00001173_004,match,,26,plane:26,26,plane:26,1.1e-13,analytic,4.1,0.5,
+00001307_003,match,,16,plane:16,16,plane:16,3.32e-06,analytic,4,0.4,
+00001314_000,match,,14,cylinder:3 plane:11,14,cylinder:3 plane:11,1.03e-06,analytic,11.6,1.8,
+00001323_000,match,,29,cone:10 cylinder:5 plane:14,29,cone:10 cylinder:5 plane:14,4.07e-06,analytic,18.2,2.4,
+00001339_007,match,,3,cylinder:1 plane:2,3,cylinder:1 plane:2,2.07e-08,analytic,8.6,0.7,
+00001439_023,miss,not the same solids,25,cone:10 cylinder:5 plane:10,10594,cylinder:4 plane:10590,,hybrid,9.9,47.1,yes
+00001543_010,match,,6,cylinder:3 plane:3,6,cylinder:3 plane:3,1.12e-06,analytic,13.6,0.8,
+00001555_001,miss,face types differ,197,cone:3 cylinder:65 extrusion:1 plane:128,216,cone:18 cylinder:36 plane:162,,analytic,32.4,5,
+00001582_005,match,,41,cylinder:6 plane:35,41,cylinder:6 plane:35,7.87e-07,analytic,7.8,1.2,
+00001659_000,match,,11,cylinder:5 plane:6,11,cylinder:5 plane:6,3.89e-07,analytic,10.2,0.9,
+00001664_000,match,,6,plane:6,6,plane:6,1.57e-06,analytic,4,0.9,
+00001696_005,match,,6,plane:6,6,plane:6,3.08e-06,analytic,1.6,0.2,
+00001722_000,match,,6,plane:6,6,plane:6,2.69e-05,analytic,2.4,0.4,
+00001745_008,miss,face types differ,68,cylinder:8 plane:60,70,cylinder:8 plane:62,,analytic,12,6.8,yes
+00001885_011,match,,7,cylinder:3 plane:4,7,cylinder:3 plane:4,2.56e-07,analytic,4.4,0.5,
+00001906_002,miss,a face is more than the tolerance off,20,cylinder:8 plane:12,20,cylinder:8 plane:12,0.0176,analytic,5.2,0.7,
+00001929_000,match,,39,cylinder:14 plane:25,39,cylinder:14 plane:25,1.97e-07,analytic,22.6,2.2,
+00002056_000,match,,15,cylinder:5 plane:10,15,cylinder:5 plane:10,3.71e-07,analytic,8.6,1.7,
+00002110_000,match,,28,plane:28,28,plane:28,9.88e-05,analytic,5.2,0.5,
+00002136_006,match,,26,cylinder:15 plane:11,26,cylinder:15 plane:11,1.28e-07,analytic,10.2,1.2,
+00002138_008,match,,5,cylinder:1 plane:2 torus:2,5,cylinder:1 plane:2 torus:2,8.48e-08,analytic,10.2,1,
+00002146_016,miss,face types differ,34,bspline:6 cylinder:2 plane:26,6709,bspline:31 cone:1 cylinder:9 plane:6664 revolution:1 torus:3,,hybrid,119.5,163,yes
+00002169_004,match,,14,cone:2 cylinder:6 plane:6,14,cone:2 cylinder:6 plane:6,1e-07,analytic,78.4,2,
+00002220_000,match,,8,plane:8,8,plane:8,0.000118,analytic,4.7,0.7,
+00002221_001,match,,8,plane:8,8,plane:8,2.46e-05,analytic,1.8,0.3,
+00002233_000,match,,46,cylinder:9 plane:37,46,cylinder:9 plane:37,6.96e-06,analytic,11.9,1.7,
+00002247_001,miss,face types differ,60,bspline:16 cylinder:26 plane:18,375,bspline:1 cone:5 cylinder:15 plane:344 revolution:1 torus:9,,hybrid,31.9,51.4,yes
+00002260_003,match,,18,cylinder:4 plane:14,18,cylinder:4 plane:14,6.66e-07,analytic,4.7,0.9,
+00002299_000,miss,face types differ,28,cylinder:13 plane:11 torus:4,490,bspline:1 cylinder:12 plane:473 torus:4,,hybrid,16.2,23.7,yes
+00002303_003,miss,face types differ,30,cylinder:14 plane:16,37,cone:1 cylinder:14 plane:22,,analytic,14.8,3,
+00002311_011,miss,face types differ,133,cylinder:46 plane:87,339,cylinder:22 plane:317,,analytic,12,5.3,
+00002312_012,miss,face types differ,100,cone:8 cylinder:30 plane:62,108,bspline:1 cone:12 cylinder:26 plane:67 sphere:1 torus:1,,analytic,21.8,9.2,
+00002313_013,miss,face types differ,128,cylinder:70 plane:58,684,cylinder:4 plane:680,,analytic,8.7,7.1,
+00002348_005,match,,18,cylinder:6 plane:12,18,cylinder:6 plane:12,7.65e-06,analytic,4.5,0.7,
+00002352_000,match,,22,cylinder:3 plane:19,22,cylinder:3 plane:19,3.88e-07,analytic,4.3,0.8,
+00002407_004,match,,8,cylinder:6 plane:2,8,cylinder:6 plane:2,2.34e-07,analytic,6.7,0.9,
+00002440_009,match,,9,cylinder:1 plane:8,9,cylinder:1 plane:8,1.5e-06,analytic,3,0.6,
+00002466_000,match,,10,cone:2 cylinder:4 plane:4,10,cone:2 cylinder:4 plane:4,4.86e-07,analytic,95.6,1.4,
+00002468_000,miss,face types differ,39,cylinder:13 plane:26,27,cylinder:14 plane:13,,analytic,13.5,1.5,
+00002498_000,miss,face types differ,50,cylinder:42 plane:8,235,cone:13 cylinder:11 plane:193 sphere:1 torus:17,,analytic,9.1,25.6,
+00002516_006,miss,face types differ,3,bspline:1 plane:2,23726,plane:23726,,faceted,51.9,135.9,yes
+00002533_001,match,,3,cylinder:1 plane:2,3,cylinder:1 plane:2,3e-06,analytic,11,0.9,
+00002606_000,match,,3,cylinder:1 plane:2,3,cylinder:1 plane:2,2.82e-08,analytic,7.6,0.6,
+00002618_000,miss,face types differ,6,cylinder:3 plane:2 torus:1,9,bspline:5 cylinder:2 plane:2,,analytic,71.2,24.3,
+00002718_004,match,,10,plane:10,10,plane:10,5.76e-07,analytic,11,1.6,
+00002724_010,match,,10,plane:10,10,plane:10,1.22e-05,analytic,2.6,0.3,
+00002800_000,miss,face types differ,13,cylinder:3 plane:4 torus:6,17,cone:3 cylinder:3 plane:4 sphere:2 torus:5,,analytic,7.9,6.3,yes
+00002817_002,match,,93,cylinder:61 plane:32,93,cylinder:61 plane:32,5.03e-06,analytic,24.3,4.3,
+00002891_000,match,,18,cylinder:8 plane:10,18,cylinder:8 plane:10,9.08e-05,analytic,17.6,2.1,
+00002906_002,match,,14,cylinder:2 plane:12,14,cylinder:2 plane:12,0.000102,analytic,4.1,0.6,
+00002966_010,match,,3,cylinder:1 plane:2,3,cylinder:1 plane:2,1.53e-07,analytic,4.4,0.3,
+00002967_000,miss,face types differ,31,cylinder:8 plane:23,31,cylinder:7 plane:23 torus:1,,analytic,17,2.8,
+00003012_000,miss,face types differ,48,cylinder:12 plane:24 torus:12,49,cone:1 cylinder:12 plane:24 torus:12,,analytic,21.8,248.9,
+00003043_030,miss,face types differ,115,cylinder:61 plane:54,202,cone:7 cylinder:43 plane:148 torus:4,,analytic,51.2,136.8,yes
+00003073_002,miss,face types differ,44,cylinder:20 plane:24,41,bspline:4 cylinder:15 plane:21 revolution:1,,analytic,6.6,1.7,
+00003189_003,miss,face types differ,67,cylinder:32 plane:33 torus:2,69,cylinder:32 plane:33 sphere:1 torus:3,,analytic,12.7,14.1,yes
+00003209_014,match,,10,cylinder:4 plane:6,10,cylinder:4 plane:6,1.23e-05,analytic,3.4,0.4,
+00003221_002,match,,30,cylinder:6 plane:24,30,cylinder:6 plane:24,6.95e-07,analytic,9.8,1.2,
+00003299_002,miss,face types differ,63,bspline:4 cylinder:17 plane:42,65,cylinder:16 plane:42 torus:7,,analytic,16.6,16,yes
+00003337_000,match,,7,cylinder:1 plane:6,7,cylinder:1 plane:6,1.06e-06,analytic,8.5,1.2,
+00003357_004,miss,face types differ,682,cone:98 cylinder:76 plane:508,682,cone:56 cylinder:100 plane:508 torus:18,,analytic,144.2,20.6,
+00003361_008,match,,4,cylinder:2 plane:2,4,cylinder:2 plane:2,6.12e-07,analytic,4.1,0.3,
+00003371_001,match,,10,cylinder:1 plane:9,10,cylinder:1 plane:9,6.34e-06,analytic,4,0.6,
+00003395_000,miss,face types differ,162,cylinder:20 plane:138 torus:4,162,cone:2 cylinder:12 plane:142 torus:6,,analytic,20.8,16.2,yes
+00003399_001,miss,face types differ,47,cylinder:12 plane:28 torus:7,132,cone:4 cylinder:15 plane:110 sphere:1 torus:2,,hybrid,10.3,13,yes
+00003456_007,miss,face types differ,78,cylinder:30 plane:40 torus:8,894,bspline:20 cone:6 cylinder:17 plane:846 torus:5,,hybrid,28.6,57.2,yes
+00003485_000,match,,56,cone:16 cylinder:8 plane:32,56,cone:16 cylinder:8 plane:32,2.73e-06,analytic,12.5,1.4,
+00003583_000,match,,33,cone:3 cylinder:12 plane:18,33,cone:3 cylinder:12 plane:18,0.000375,analytic,30.9,1,
+00003587_001,match,,39,cylinder:16 plane:23,39,cylinder:16 plane:23,7.78e-06,analytic,8.6,1.5,
+00003717_000,match,,10,cylinder:4 plane:6,10,cylinder:4 plane:6,2.31e-05,analytic,8.3,1.1,
+00003751_021,miss,face types differ,51,bspline:23 cone:1 cylinder:15 plane:12,44700,plane:44700,,faceted,53.2,168.2,yes
+00003772_008,match,,18,cylinder:8 plane:10,18,cylinder:8 plane:10,1.36e-05,analytic,4.6,1,
+00003811_001,match,,7,cylinder:3 plane:4,7,cylinder:3 plane:4,1.88e-07,analytic,1.9,0.3,
+00003819_009,miss,no export,26,cylinder:14 plane:11 torus:1,,,,,,,
+00003838_001,miss,face types differ,63,cylinder:24 plane:31 torus:8,290,cylinder:24 plane:261 sphere:1 torus:4,,hybrid,38.3,26.7,yes
+00003840_000,miss,face types differ,175,cone:6 cylinder:19 plane:150,3215,plane:3215,,planar,12.9,52.3,yes
+00003858_003,match,,5,cylinder:2 plane:3,5,cylinder:2 plane:3,1.03e-07,analytic,9.1,0.9,
+00003964_001,match,,27,plane:27,27,plane:27,0,analytic,3.7,0.5,
+00003971_006,match,,15,cone:2 cylinder:3 plane:10,15,cone:2 cylinder:3 plane:10,8.73e-07,analytic,17.3,1.1,
+00003994_029,miss,face types differ,38,plane:38,36,plane:36,,analytic,6.8,0.7,
+00004002_001,miss,not the same solids,31,cylinder:11 plane:20,11446,plane:11446,,none,6.8,3.2,yes
+00004020_016,miss,not the same solids,25,cone:4 cylinder:6 plane:10 torus:5,32,bspline:1 cone:4 cylinder:6 plane:12 torus:9,,analytic,41.9,24.7,
+00004062_001,miss,not the same solids,7,cylinder:3 plane:4,24246,plane:24246,,none,3.9,13,yes
+00004135_005,miss,face types differ,90,bspline:10 plane:80,112,cone:2 cylinder:10 plane:96 revolution:2 sphere:2,,analytic,13.8,5.8,
+00004300_012,miss,face types differ,36,cylinder:2 plane:34,74,cylinder:26 plane:48,,analytic,28.9,5,
+00004314_026,miss,not the same solids,276,cylinder:54 plane:222,48711,plane:48711,,none,61.5,40.1,yes
+00004316_028,miss,face types differ,32,bspline:2 cylinder:14 plane:16,19468,bspline:5 cone:1 cylinder:10 plane:19452,,hybrid,42.5,226.2,yes
+00004361_022,miss,face types differ,24,cylinder:22 plane:2,24,bspline:8 cylinder:12 plane:2 torus:2,,analytic,61.2,36.1,
+00004366_027,miss,face types differ,32,cylinder:24 plane:8,32,bspline:2 cone:2 cylinder:20 plane:7 revolution:1,,analytic,42.8,9.1,
+00004399_000,match,,12,cone:2 cylinder:2 plane:8,12,cone:2 cylinder:2 plane:8,8e-08,analytic,63,0.9,
+00004411_009,miss,face types differ,66,cylinder:37 plane:29,72,bspline:3 cone:1 cylinder:30 plane:28 revolution:8 torus:2,,analytic,9.6,3.6,
+00004433_000,match,,7,cylinder:1 plane:6,7,cylinder:1 plane:6,8.59e-07,analytic,4,0.8,
+00004473_001,match,,15,cylinder:6 plane:9,15,cylinder:6 plane:9,9.77e-07,analytic,13.2,1,
+00004480_001,miss,a face is more than the tolerance off,22,cylinder:6 plane:16,22,cylinder:6 plane:16,0.00133,analytic,8.9,1.5,
+00004495_003,match,,4,cylinder:2 plane:2,4,cylinder:2 plane:2,1.94e-08,analytic,30.6,2.8,
+00004497_000,miss,face types differ,20,cylinder:7 plane:13,20,cone:2 cylinder:6 plane:12,,analytic,16,0.9,
+00004505_000,match,,22,cylinder:10 plane:12,22,cylinder:10 plane:12,1.15e-06,analytic,9.5,1.4,
+00004509_000,miss,face types differ,20,cone:2 cylinder:8 plane:10,20,bspline:1 cone:2 cylinder:7 plane:9 torus:1,,analytic,21.5,7.4,
+00004522_001,match,,5,cylinder:2 plane:3,5,cylinder:2 plane:3,2.96e-08,analytic,14.5,1,
+00004530_000,match,,45,cylinder:4 plane:41,45,cylinder:4 plane:41,8.07e-07,analytic,5.8,0.8,
+00004553_004,match,,6,plane:6,6,plane:6,3.38e-07,analytic,1.8,0.2,
+00004560_004,miss,face types differ,10,bspline:6 plane:4,28611,plane:28611,,hybrid,32.6,141.2,yes
+00004607_001,match,,6,plane:6,6,plane:6,2.43e-07,analytic,4.1,0.8,
+00004622_003,match,,23,cylinder:8 plane:15,23,cylinder:8 plane:15,2.17e-06,analytic,6.2,1.1,
+00004644_003,match,,18,cylinder:4 plane:14,18,cylinder:4 plane:14,2.08e-06,analytic,12.6,2.8,
+00004684_000,match,,31,cylinder:15 plane:16,31,cylinder:15 plane:16,6.58e-06,analytic,5.3,0.7,
+00004691_005,miss,face types differ,56,cylinder:30 plane:26,63,cylinder:29 plane:33 sphere:1,,analytic,9.6,1.7,
+00004747_000,match,,10,cylinder:2 plane:8,10,cylinder:2 plane:8,5.73e-06,analytic,7.5,1.5,
+00004757_003,miss,not the same solids,26,plane:26,32978,plane:32978,,none,8.5,10.6,yes
+00004787_033,match,,8,cone:4 cylinder:2 plane:2,8,cone:4 cylinder:2 plane:2,2.25e-07,analytic,23.7,1.1,
+00004811_057,match,,39,cylinder:17 plane:22,39,cylinder:17 plane:22,2.13e-06,analytic,6.2,0.9,
+00004843_089,match,,10,cone:2 cylinder:4 plane:4,10,cone:2 cylinder:4 plane:4,2.04e-07,analytic,39.1,0.9,
+00004856_102,match,,12,cylinder:6 plane:6,12,cylinder:6 plane:6,1.13e-07,analytic,14.9,1.1,
+00004883_129,match,,5,cylinder:3 plane:2,5,cylinder:3 plane:2,0.000649,analytic,12.8,1.6,
+00004906_000,miss,face types differ,32,cylinder:22 plane:10,29,cylinder:19 plane:8 torus:2,,analytic,12.2,1,
+00004986_050,match,,28,cone:2 cylinder:7 plane:19,28,cone:2 cylinder:7 plane:19,3.78e-06,analytic,12.5,1.3,
+00004988_052,miss,face types differ,28,cylinder:10 plane:18,30,bspline:6 cylinder:9 plane:15,,analytic,33,12,
+00004999_063,match,,25,cone:4 cylinder:5 plane:16,25,cone:4 cylinder:5 plane:16,1.05e-06,analytic,9.3,1,
+00005057_009,match,,11,cylinder:5 plane:6,11,cylinder:5 plane:6,2.46e-08,analytic,11.4,1,
+00005108_001,match,,6,plane:6,6,plane:6,2.36e-06,analytic,5.1,0.6,
+00005134_007,miss,face types differ,105,cylinder:39 plane:58 torus:8,122,cone:5 cylinder:39 plane:64 revolution:5 torus:9,,analytic,19.9,12.5,
+00005143_005,match,,10,cylinder:4 plane:6,10,cylinder:4 plane:6,1.78e-06,analytic,4.5,1,
+00005209_033,match,,45,cylinder:16 plane:29,45,cylinder:16 plane:29,0.000318,analytic,7.9,1.1,
+00005229_053,match,,7,cone:2 cylinder:2 plane:3,7,cone:2 cylinder:2 plane:3,7.52e-08,analytic,36.1,1.4,
+00005245_012,miss,face types differ,14,bspline:10 plane:2 torus:2,27152,plane:27152,,faceted,16.1,148.2,yes
+00005260_009,miss,face types differ,146,cone:20 cylinder:36 plane:86 sphere:4,2236,bspline:8 cone:11 cylinder:33 plane:2183 sphere:1,,hybrid,60.8,42,yes
+00005315_007,match,,20,cylinder:16 plane:4,20,cylinder:16 plane:4,1.47e-07,analytic,11.8,1.9,
+00005380_021,match,,15,cylinder:5 plane:8 torus:2,15,cylinder:5 plane:8 torus:2,1.49e-06,analytic,7.9,1,
+00005403_007,match,,5,cone:2 cylinder:1 plane:2,5,cone:2 cylinder:1 plane:2,3.94e-07,analytic,7,0.5,
+00005406_001,miss,face types differ,166,cylinder:94 plane:60 torus:12,382,cone:15 cylinder:86 plane:269 revolution:6 torus:6,,hybrid,30.5,61.4,yes
+00005457_011,match,,40,cylinder:2 plane:38,40,cylinder:2 plane:38,4.76e-07,analytic,16.3,1.8,
+00005493_012,miss,not the same solids,55,cylinder:24 plane:31,35320,plane:35320,,none,18.8,18.5,yes
+00005496_001,match,,11,cylinder:1 plane:10,11,cylinder:1 plane:10,8.81e-07,analytic,6.7,1.1,
+00005511_003,match,,19,cylinder:10 plane:9,19,cylinder:10 plane:9,0.000594,analytic,8.1,1,
+00005570_005,match,,6,cylinder:3 plane:3,6,cylinder:3 plane:3,1.3e-08,analytic,21.5,2,
+00005649_003,match,,6,plane:6,6,plane:6,1.22e-05,analytic,1.5,0.2,
+00005654_008,match,,6,plane:6,6,plane:6,2.73e-05,analytic,5.9,1.1,
+00005655_009,match,,7,plane:7,7,plane:7,2.75e-05,analytic,3.8,0.7,
+00005663_000,match,,296,cone:1 cylinder:59 plane:236,296,cone:1 cylinder:59 plane:236,3.23e-06,analytic,89.9,7,
+00005703_001,match,,20,cone:6 plane:14,20,cone:6 plane:14,2.21e-05,analytic,88.7,1.2,
+00005733_000,match,,4,cylinder:2 plane:2,4,cylinder:2 plane:2,1.12e-07,analytic,4.8,0.8,
+00005763_001,match,,24,cylinder:4 plane:20,24,cylinder:4 plane:20,5.72e-07,analytic,12.7,1.7,
+00005828_013,miss,face types differ,116,cylinder:57 plane:59,177,bspline:2 cone:8 cylinder:64 plane:102 sphere:1,,analytic,22.5,33.9,yes
+00005849_003,miss,face types differ,4,bspline:1 cylinder:1 plane:2,3,bspline:1 plane:2,,analytic,10.7,16.9,
+00005897_000,match,,10,cylinder:2 plane:8,10,cylinder:2 plane:8,1.14e-05,analytic,7,0.9,
+00005905_005,match,,35,plane:35,35,plane:35,0.000104,analytic,7.6,1,
+00005909_009,miss,face types differ,3,bspline:1 plane:2,4,plane:2 sphere:2,,analytic,4.4,1.3,
+00005962_012,match,,6,plane:6,6,plane:6,2.99e-05,analytic,2.6,0.7,
+00005963_013,match,,6,plane:6,6,plane:6,3.42e-05,analytic,2.4,0.5,
+00006035_019,match,,98,cylinder:21 plane:77,98,cylinder:21 plane:77,6.76e-07,analytic,14.5,1.4,
+00006058_042,match,,4,cylinder:2 plane:2,4,cylinder:2 plane:2,3.84e-07,analytic,7.4,0.5,
+00006066_003,match,,22,cylinder:6 plane:16,22,cylinder:6 plane:16,1.1e-06,analytic,6.6,1.2,
+00006111_000,match,,30,cylinder:4 plane:26,30,cylinder:4 plane:26,6.7e-06,analytic,6.3,0.7,
+00006118_002,match,,146,cylinder:70 plane:76,146,cylinder:70 plane:76,3.08e-06,analytic,15.2,3,
+00006232_042,miss,face types differ,10,bspline:4 plane:6,2399,bspline:2 cylinder:2 plane:2395,,hybrid,17.7,58.9,yes
+00006241_002,match,,20,cylinder:6 plane:6 torus:8,20,cylinder:6 plane:6 torus:8,6.44e-08,analytic,18.8,1.3,
+00006266_004,miss,face types differ,54,cylinder:23 plane:29 torus:2,59,cone:10 cylinder:16 plane:30 torus:3,,analytic,28,50.7,yes
+00006268_006,miss,face types differ,78,cylinder:30 plane:40 torus:8,99,bspline:17 cone:6 cylinder:22 plane:44 sphere:1 torus:9,,analytic,33.2,68.8,yes
+00006322_002,match,,43,plane:43,43,plane:43,5.04e-06,analytic,5.4,0.7,
+00006340_000,miss,face types differ,6,bspline:5 cylinder:1,18248,plane:18248,,faceted,28.2,122.3,yes
+00006416_007,match,,6,plane:6,6,plane:6,1.1e-05,analytic,2.1,0.2,
+00006445_000,miss,face types differ,3,extrusion:1 plane:2,363,bspline:7 cone:3 cylinder:3 plane:348 revolution:1 torus:1,,hybrid,14.3,16.5,yes
+00006465_011,match,,8,cylinder:4 plane:4,8,cylinder:4 plane:4,2.36e-07,analytic,9.3,0.8,
+00006482_000,match,,26,plane:26,26,plane:26,1.28e-06,analytic,7.8,1,
+00006553_005,miss,face types differ,20,cone:4 cylinder:7 plane:9,22,cone:4 cylinder:7 plane:11,,analytic,10.6,0.9,
+00006560_012,match,,28,cylinder:9 plane:19,28,cylinder:9 plane:19,1.52e-06,analytic,9.9,1.3,
+00006566_018,miss,face types differ,1,torus:1,10790,plane:10790,,faceted,1.8,9.6,yes
+00006655_003,match,,32,cylinder:6 plane:26,32,cylinder:6 plane:26,0.000918,analytic,22.2,2.8,
+00006683_016,match,,21,cylinder:15 plane:6,21,cylinder:15 plane:6,1.39e-06,analytic,5.6,1.6,
+00006716_001,match,,6,plane:6,6,plane:6,9.77e-05,analytic,1.8,0.1,
+00006724_000,miss,face types differ,142,cylinder:64 plane:78,1629,bspline:5 cone:8 cylinder:21 plane:1594 sphere:1,,hybrid,50.5,56.6,yes
+00006734_000,miss,face types differ,211,cylinder:8 plane:203,209,cone:2 cylinder:8 plane:199,,analytic,27.6,2.9,
+00006774_036,miss,face types differ,34,cylinder:13 plane:21,2268,plane:2268,,planar,7.2,30.4,yes
+00006788_000,match,,16,cylinder:4 plane:12,16,cylinder:4 plane:12,1.88e-07,analytic,8,0.9,
+00006820_000,miss,face types differ,21,cylinder:9 plane:12,22,cylinder:9 plane:13,,analytic,20,7.8,yes
+00006879_006,miss,face types differ,26,cylinder:10 plane:16,49,cylinder:28 plane:20 torus:1,,analytic,8.2,7.3,yes
+00006897_024,miss,face types differ,19,cylinder:13 plane:6,67,cone:6 cylinder:38 plane:18 torus:5,,analytic,9.3,19.5,yes
+00006954_000,miss,not the same solids,11,cylinder:2 plane:9,19,cylinder:2 plane:17,,analytic,9.7,1.7,
+00007005_007,miss,face types differ,103,cone:2 cylinder:30 plane:71,113,cone:6 cylinder:30 plane:76 torus:1,,analytic,21.2,12.3,yes
+00007028_013,match,,198,cylinder:18 plane:180,198,cylinder:18 plane:180,0.0001,analytic,19.1,3.2,
+00007106_000,match,,20,cylinder:10 plane:10,20,cylinder:10 plane:10,3.49e-06,analytic,17.9,2.3,
+00007111_000,miss,face types differ,23,bspline:4 cylinder:6 plane:13,5528,bspline:3 cylinder:6 plane:5519,,hybrid,15.1,107,yes
+00007162_002,miss,face types differ,41,cylinder:21 plane:20,37,cylinder:21 plane:16,,analytic,12.5,1.1,
+00007170_010,miss,face types differ,42,cylinder:33 plane:9,1338,bspline:4 cylinder:26 plane:1306 torus:2,,hybrid,37.6,57,yes
+00007191_007,match,,11,cylinder:1 plane:10,11,cylinder:1 plane:10,9.59e-07,analytic,5.4,0.9,
+00007195_000,match,,30,cylinder:13 plane:17,30,cylinder:13 plane:17,4.81e-06,analytic,9.5,1.6,
+00007238_003,match,,7,cylinder:3 plane:4,7,cylinder:3 plane:4,2.24e-06,analytic,8,0.6,
+00007287_001,miss,not the same solids,25,cone:4 cylinder:6 plane:10 torus:5,32,bspline:1 cone:4 cylinder:6 plane:12 torus:9,,analytic,42.2,24.8,
+00007293_007,match,,10,cylinder:4 plane:6,10,cylinder:4 plane:6,5.31e-07,analytic,3.8,0.4,
+00007313_000,miss,a face is more than the tolerance off,10,cone:2 cylinder:4 plane:3 sphere:1,10,cone:2 cylinder:4 plane:3 sphere:1,0.00742,analytic,15.2,1,
+00007317_003,miss,a face is more than the tolerance off,60,cylinder:2 plane:58,60,cylinder:2 plane:58,0.0038,analytic,9.9,1.3,
+00007356_009,match,,7,plane:7,7,plane:7,0.000208,analytic,2.5,0.2,
+00007454_019,match,,14,plane:14,14,plane:14,2.19e-06,analytic,2.4,0.4,
+00007458_023,match,,8,cylinder:4 plane:4,8,cylinder:4 plane:4,2.22e-07,analytic,7.9,1.2,
+00007470_002,match,,6,plane:6,6,plane:6,1.18e-05,analytic,3.4,0.5,
+00007663_000,miss,face types differ,27,cylinder:14 plane:13,83,cylinder:10 plane:73,,analytic,7.5,2,
+00007687_001,match,,14,cylinder:4 plane:10,14,cylinder:4 plane:10,1.23e-05,analytic,4.7,0.9,
+00007811_003,miss,face types differ,16,cylinder:7 plane:9,116,cylinder:2 plane:114,,hybrid,5.1,10.4,yes
+00007840_001,match,,5,cylinder:2 plane:3,5,cylinder:2 plane:3,3.31e-08,analytic,10.9,1,
+00007852_000,miss,face types differ,8,extrusion:1 plane:7,14,bspline:5 cone:1 cylinder:1 plane:7,,analytic,8.4,4.8,
+00007881_009,miss,face types differ,8,cylinder:3 plane:3 torus:2,6,bspline:2 cylinder:1 plane:3,,analytic,14,13.7,
+00007883_011,match,,9,cylinder:1 plane:8,9,cylinder:1 plane:8,2.74e-08,analytic,7,1.1,
+00007913_000,match,,29,plane:29,29,plane:29,1.53e-06,analytic,3.4,0.5,
+00007917_001,miss,face types differ,53,cylinder:19 plane:32 torus:2,50,cylinder:21 plane:26 torus:3,,analytic,19.6,43.1,yes
+00007952_001,match,,29,cone:2 cylinder:11 plane:16,29,cone:2 cylinder:11 plane:16,5.43e-05,analytic,15.5,1.2,
+00007996_019,miss,face types differ,27,bspline:4 cylinder:8 plane:14 torus:1,32,cone:2 cylinder:6 plane:13 revolution:1 torus:10,,analytic,14.6,28.9,yes
+00008022_013,miss,face types differ,13,cylinder:10 plane:3,13,cone:2 cylinder:8 plane:3,,analytic,6.9,0.7,
+00008046_007,miss,face types differ,1624,plane:1624,153,cone:2 cylinder:11 plane:136 revolution:1 sphere:3,,analytic,53,44.6,yes
+00008160_000,match,,34,cylinder:10 plane:24,34,cylinder:10 plane:24,3.17e-06,analytic,8.2,1.1,
+00008167_006,match,,4,cylinder:2 plane:2,4,cylinder:2 plane:2,5.67e-08,analytic,3.8,0.4,
+00008178_017,miss,face types differ,225,cone:4 cylinder:74 plane:147,225,cone:40 cylinder:2 plane:183,,analytic,64.3,3.9,
+00008269_002,miss,face types differ,11,cylinder:5 plane:6,56,cylinder:1 plane:55,,analytic,2.9,1.1,
+00008272_005,miss,face types differ,22,cylinder:10 plane:12,44,cylinder:14 plane:30,,analytic,4.4,3.1,
+00008274_000,miss,face types differ,37,cylinder:17 plane:20,37,cylinder:11 plane:20 torus:6,,analytic,8.9,1.1,
+00008313_000,miss,face types differ,45,cylinder:8 plane:35 torus:2,43,cylinder:8 plane:33 torus:2,,analytic,26.3,8.2,
+00008335_005,miss,face types differ,5,cone:2 cylinder:1 plane:2,3050,plane:3050,,planar,2.1,9.7,yes
+00008339_009,match,,6,cone:2 cylinder:2 plane:2,6,cone:2 cylinder:2 plane:2,1.2e-07,analytic,34.9,2.1,
+00008346_005,miss,face types differ,68,bspline:32 cylinder:4 plane:32,1058,cone:2 cylinder:1 plane:1052 sphere:1 torus:2,,hybrid,16.3,28.4,yes
+00008408_000,miss,not the same solids,20,plane:20,27494,plane:27494,,none,4.8,7.1,yes
+00008564_003,match,,45,plane:45,45,plane:45,4.12e-06,analytic,10.1,1.2,
+00008681_002,match,,7,cone:1 cylinder:3 plane:3,7,cone:1 cylinder:3 plane:3,3.82e-07,analytic,19.3,1.3,
+00008688_009,miss,face types differ,45,cylinder:35 plane:10,47,cylinder:33 plane:14,,analytic,20.3,3.3,
+00008690_011,miss,face types differ,141,cylinder:131 plane:10,151,cylinder:135 plane:16,,analytic,17.1,7.6,
+00008703_024,match,,16,cone:8 cylinder:6 plane:2,16,cone:8 cylinder:6 plane:2,4.04e-07,analytic,12.9,1.2,
+00008736_002,match,,17,cylinder:5 plane:12,17,cylinder:5 plane:12,2.59e-07,analytic,11.7,2,
+00008827_000,match,,31,cylinder:9 plane:21 torus:1,31,cylinder:9 plane:21 torus:1,0.000971,analytic,15,1.9,
+00008829_000,miss,face types differ,484,bspline:120 cylinder:2 plane:362,430,cone:24 cylinder:2 plane:362 revolution:22 sphere:20,,analytic,43.5,41.8,yes
+00008835_000,match,,6,plane:6,6,plane:6,0,analytic,1.7,0.2,
+00008869_006,miss,face types differ,84,cone:21 cylinder:14 plane:49,84,cone:13 cylinder:14 plane:49 sphere:8,,analytic,12,1.4,
+00008883_000,miss,face types differ,562,bspline:46 cylinder:4 plane:512,826,bspline:2 cone:3 cylinder:24 plane:783 sphere:1 torus:13,,hybrid,68.1,84.8,yes
+00008914_019,match,,4,cylinder:2 plane:2,4,cylinder:2 plane:2,3.02e-07,analytic,2.8,0.3,
+00008948_003,match,,68,cone:1 cylinder:28 plane:39,68,cone:1 cylinder:28 plane:39,1.53e-06,analytic,23.2,9.2,yes
+00008972_000,match,,54,cylinder:5 plane:49,54,cylinder:5 plane:49,1.1e-06,analytic,9.4,1.5,
+00008996_001,match,,256,plane:256,256,plane:256,9.54e-07,analytic,30.1,3.7,
+00009016_002,match,,11,cylinder:1 plane:10,11,cylinder:1 plane:10,2.02e-06,analytic,8.6,2,
+00009041_006,match,,27,cylinder:6 plane:21,27,cylinder:6 plane:21,6.75e-07,analytic,10.3,1.2,
+00009079_017,miss,not the same solids,82,cylinder:34 plane:44 torus:4,119,cone:12 cylinder:40 plane:67,,analytic,17.1,21.6,yes
+00009232_000,miss,face types differ,69,cylinder:16 plane:53,721,bspline:3 cylinder:15 plane:703,,hybrid,31.6,37.8,yes
+00009245_011,match,,4,cylinder:2 plane:2,4,cylinder:2 plane:2,3.41e-08,analytic,4.3,0.6,
+00009253_004,match,,6,plane:6,6,plane:6,1.73e-05,analytic,5.6,1.3,
+00009270_005,match,,8,cylinder:1 plane:7,8,cylinder:1 plane:7,2.55e-06,analytic,4.5,0.9,
+00009274_009,miss,face types differ,32,cone:4 cylinder:14 plane:14,32,cone:10 cylinder:8 plane:14,,analytic,8.3,2.7,
+00009276_011,miss,face types differ,32,cone:4 cylinder:14 plane:14,28,cone:5 cylinder:12 plane:11,,analytic,9,7.3,yes
+00009378_008,match,,11,cylinder:5 plane:6,11,cylinder:5 plane:6,6.58e-07,analytic,5.2,1.4,
+00009535_002,match,,14,cylinder:6 plane:8,14,cylinder:6 plane:8,1.79e-07,analytic,4.9,0.8,
+00009579_000,match,,11,cylinder:2 plane:9,11,cylinder:2 plane:9,2.24e-06,analytic,12.4,2.3,
+00009699_003,match,,6,plane:6,6,plane:6,1.91e-07,analytic,3.7,0.7,
+00009722_000,match,,10,plane:10,10,plane:10,6.66e-06,analytic,6.9,1.2,
+00009738_015,miss,a face is more than the tolerance off,21,cone:8 cylinder:3 plane:10,21,cone:8 cylinder:3 plane:10,0.00676,analytic,18.8,2,
+00009784_000,miss,face types differ,68,cylinder:34 plane:31 torus:3,74,cone:3 cylinder:37 plane:29 torus:5,,analytic,42.8,30.3,yes
+00009801_000,match,,17,cylinder:3 plane:14,17,cylinder:3 plane:14,1.71e-06,analytic,6.8,1,
+00009841_002,miss,face types differ,10,cylinder:4 plane:6,10,cone:1 cylinder:3 plane:6,,analytic,2.2,0.4,
+00009891_026,miss,face types differ,19,cylinder:6 plane:13,18,cylinder:6 plane:12,,analytic,8.3,0.8,
+00009898_033,match,,53,cylinder:16 plane:37,53,cylinder:16 plane:37,1.73e-06,analytic,10,1,
+00009942_077,match,,21,cylinder:8 plane:13,21,cylinder:8 plane:13,3.05e-07,analytic,13.7,0.9,
+00009987_001,match,,4,cylinder:2 plane:2,4,cylinder:2 plane:2,8.15e-07,analytic,9.7,0.7,
+00009988_002,match,,4,cylinder:2 plane:2,4,cylinder:2 plane:2,1.22e-05,analytic,4.4,0.3,

@@ -145,10 +145,11 @@ export async function thumbnail(url, width, height) {
 
 /**
  * An interactive viewer in `canvas`: orbit, pan and zoom, hover a face to light it up (`onHover(face)` gets
- * its index or -1). Returns { part, fit, setEdges, addOverlay, removeOverlay }.
+ * its index or -1). Returns { part, fit, show, setEdges, addOverlay, removeOverlay }; `show(url)` swaps in another
+ * view of the same part (a miss's original and our export) and keeps the camera.
  */
 export async function mountViewer(canvas, url, { onHover } = {}) {
-  const part = buildPart(await loadView(url));
+  let part = buildPart(await loadView(url));
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
   const scene = new THREE.Scene();
@@ -196,9 +197,20 @@ export async function mountViewer(canvas, url, { onHover } = {}) {
   loop();
 
   const overlays = new Map();
+  const views = new Map([[url, part]]);
   return {
-    part,
+    get part() { return part; },
     fit: () => { frame(camera, part, controls); dirty = true; },
+    show: async (next) => {
+      if (!views.has(next)) views.set(next, buildPart(await loadView(next)));
+      const edges = part.userData.edges.visible;
+      part.userData.highlight(-1);
+      scene.remove(part);
+      part = views.get(next);
+      part.userData.edges.visible = edges;
+      scene.add(part);
+      dirty = true;
+    },
     setEdges: (on) => { part.userData.edges.visible = on; dirty = true; },
     setSolid: (on) => { part.userData.mesh.visible = on; dirty = true; },
     /** Adds a triangle soup (float32, in the file's coordinates) drawn as a wireframe over the part. */
